@@ -131,7 +131,7 @@ python3 -m http.server 8000 --directory site
 
 ## Demo Video
 
-[`demo/`](demo/) contains a deterministic 15.5-second kinetic typography showcase driven by the compiled `MuetSans-Regular.woff2` font (single unbroken text nodes, zero JS fading spans) and [`scripts/record_demo.py`](scripts/record_demo.py) captures it frame-by-frame on a virtual clock into 60 fps H.264 MP4s.
+[`demo/`](demo/) contains a deterministic 16.0-second Parisian bistro kinetic typography showcase driven by the compiled `MuetSans-Regular.woff2` font (single unbroken text nodes, zero JS fading spans) and [`scripts/record_demo.py`](scripts/record_demo.py) captures it frame-by-frame on a virtual clock into 60 fps H.264 MP4s.
 
 ### Preview in a Browser
 
