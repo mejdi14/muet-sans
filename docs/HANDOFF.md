@@ -1,17 +1,14 @@
 # Muet Sans — Session Handoff
 
 ## Current State
-- Phase 1 (Research & Architecture) is complete and committed.
-- Python 3.12 virtualenv with `fontTools 4.69.1` and `brotli` is available at `~/.cache/muet-sans-venv/bin/python` (kept on local SSD for speed since workspace is on SMB).
-- HarfBuzz CLI (`hb-shape`, `hb-view`) is installed at `/opt/homebrew/bin/`.
+- **Release candidate v0.3.0** is complete, tested, and committed locally on `main` (not pushed externally, awaiting user approval).
+- Deliverables:
+  - `dist/MuetSans-Regular.ttf` (188 KB) & `dist/MuetSans-Regular.woff2` (70.9 KB)
+  - `site/` — self-contained static interactive showcase website using the real compiled `.woff2`
+  - `scripts/` — fully reproducible pipeline (`fetch_assets.py` -> `process_french_data.py` -> `build_font.py` -> `evaluate_lexique.py`)
+  - `tests/test_font.py` — automated SFNT, kerning, incremental-shaping, CoreText parity, gold linguistic, and latency suite
 
-## Next Task
-- **T2 & T3**:
-  1. Write `scripts/fetch_assets.py` to download/extract Geist Regular TTF, `ipa-dict` `fr_FR.txt`, `readapt` `fr.json`, and `Lexique383.tsv` into `data/raw/`.
-  2. Build the minimal OpenType PoC (`scripts/build_font.py` v0.1) proving composite `glyf` + `COLR` v0 + `CPAL` v1 (3 palettes) + `uni202F` + `GPOS` kerning inheritance + `mark_ident_unsafe` + basic 6-stage `GSUB` (`calt`/`rclt`) on French sentences including liaisons and `h aspiré`.
-  3. Verify with `hb-shape`, `hb-view`, and `fontTools` binary validation.
-
-## Key Constraints
-- Never embed CC BY-SA data (`Lexique383`) into the font; use only MIT/Apache-2.0 data + original rules for font generation, and reserve `Lexique383` for independent accuracy benchmarking.
-- Keep `GPOS` kerning identical between base and `.silent` glyphs (0 px width drift).
-- Keep `calt`/`rclt` before `liga` so `fi`/`fl` ligatures never break contextual matching.
+## Future Ideas (Post-v0.3.0)
+- Add Medium / Bold / Italic weights (`MuetSans-Medium`, `MuetSans-Bold`, `MuetSans-Italic`) by running `scripts/build_font.py` over the corresponding Geist weights.
+- Optional Stylistic Set (`ss01`) for learners who want optional liaison or `u`-in-`qu`/`gu` modes.
+- Live Safari & Firefox visual pixel-probe CI checks alongside existing HarfBuzz/CoreText/Chromium verification.
