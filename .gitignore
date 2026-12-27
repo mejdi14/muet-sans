@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node / Web
+node_modules/
+.cache/
+
+# Downloaded raw upstream datasets & upstream zips (fetched reproducibly via scripts/fetch_assets.py)
+data/raw/
+build/tmp/
+
+# OS & editor
+.DS_Store
+*.swp
+.idea/
+.vscode/
