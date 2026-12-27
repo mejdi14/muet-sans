@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -92,6 +93,12 @@ def build_font(
 
     ttf_size, woff2_size = save_and_verify_fonts(font, ttf_out, woff2_out)
     font.close()
+
+    site_fonts_dir = REPO_ROOT / "site" / "fonts"
+    if site_fonts_dir.is_dir() and ttf_out.resolve() == DEFAULT_TTF_OUT.resolve():
+        shutil.copy2(ttf_out, site_fonts_dir / ttf_out.name)
+        if woff2_out is not None and woff2_out.exists():
+            shutil.copy2(woff2_out, site_fonts_dir / woff2_out.name)
 
     if gsub_stats["calt_before_liga"] is False or gsub_stats["rclt_before_liga"] is False:
         raise RuntimeError(f"calt/rclt must precede liga in GSUB: {gsub_stats}")

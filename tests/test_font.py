@@ -464,6 +464,35 @@ class TestMuetSansFont(unittest.TestCase):
             f"Shaping 1,000 lines took {elapsed:.3f}s (limit 3.000s)",
         )
 
+    def test_07_coretext_shaper_parity(self) -> None:
+        """Verify 100% glyph and advance parity between HarfBuzz OT and Apple CoreText when available."""
+        shapers = subprocess.run(
+            [_resolve_hb_shape(), "--list-shapers"],
+            text=True,
+            capture_output=True,
+            check=True,
+        ).stdout.splitlines()
+        if "coretext" not in {s.strip() for s in shapers}:
+            self.skipTest("CoreText shaper not available on this platform")
+
+        with GOLD_SUITE_PATH.open(encoding="utf-8") as fh:
+            gold = json.load(fh)
+        texts = [c["plain"] for c in gold.get("sentences", [])] + [
+            c["plain"] for c in gold.get("words", [])
+        ]
+        ot_out = run_hb_shape_batch(self.ttf_path, texts, extra_args=["--shaper=ot"])
+        ct_out = run_hb_shape_batch(self.ttf_path, texts, extra_args=["--shaper=coretext"])
+        diffs = [
+            (t, a, b)
+            for t, a, b in zip(texts, ot_out, ct_out)
+            if a != b
+        ]
+        self.assertEqual(
+            diffs,
+            [],
+            f"HarfBuzz OT vs CoreText mismatch on {len(diffs)}/{len(texts)} cases: {diffs[:3]}",
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
