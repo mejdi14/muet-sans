@@ -3,29 +3,49 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Muet Sans — Specimen Reel</title>
+  <title>Muet Sans — Parisian Bistro Specimen</title>
   <link rel="preload" href="../dist/MuetSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./demo.css">
 </head>
 <body>
   <div class="viewport" id="viewport">
     <main class="stage" id="stage" aria-label="Muet Sans kinetic typography specimen">
-      <!-- Subtle Swiss-editorial corner registration hairlines -->
-      <div class="reg-marks" aria-hidden="true">
-        <span class="reg-mark reg-tl"></span>
-        <span class="reg-mark reg-tr"></span>
-        <span class="reg-mark reg-bl"></span>
-        <span class="reg-mark reg-br"></span>
+      <!-- Top tricolore ribbon accent -->
+      <div class="tricolore-ribbon" aria-hidden="true">
+        <span class="tri-seg tri-bleu"></span>
+        <span class="tri-seg tri-creme"></span>
+        <span class="tri-seg tri-rouge"></span>
       </div>
 
-      <!-- Quiet editorial top header (non-French metadata: calt 0, rclt 0) -->
+      <!-- Parisian bistro double-rule menu frame with corner fleurons -->
+      <div class="bistro-frame" aria-hidden="true">
+        <div class="bistro-frame-outer"></div>
+        <div class="bistro-frame-inner"></div>
+        <svg class="corner-fleuron corner-tl" viewBox="0 0 16 16" width="14" height="14" focusable="false">
+          <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+        </svg>
+        <svg class="corner-fleuron corner-tr" viewBox="0 0 16 16" width="14" height="14" focusable="false">
+          <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+        </svg>
+        <svg class="corner-fleuron corner-bl" viewBox="0 0 16 16" width="14" height="14" focusable="false">
+          <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+        </svg>
+        <svg class="corner-fleuron corner-br" viewBox="0 0 16 16" width="14" height="14" focusable="false">
+          <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <!-- Playful Parisian editorial top bar (strictly calt 0, rclt 0) -->
       <header class="stage-header">
-        <div class="phase-meta">
-          <span class="phase-index" id="phase-index">01 / 04</span>
-          <span class="phase-divider" aria-hidden="true"></span>
-          <span class="phase-label" id="phase-label">EXHALE</span>
+        <div class="header-left">
+          <span class="tricolore-dots" aria-hidden="true">
+            <span class="tri-dot dot-bleu"></span>
+            <span class="tri-dot dot-creme"></span>
+            <span class="tri-dot dot-rouge"></span>
+          </span>
+          <span class="act-pill" id="act-pill">ACT I · BOULANGERIE</span>
         </div>
-        <div class="folio-tag" id="folio-tag">Muet Sans · Regular</div>
+        <div class="folio-tag" id="folio-tag">PARIS · OPENTYPE</div>
       </header>
 
       <!-- Shared backdrop selection layer & live caret overlay (measured via Range, zero spans in French text) -->
@@ -41,41 +61,72 @@
 
       <!-- Center specimen stage: 4 overlaid acts, each French string is a single unbroken text node -->
       <div class="acts-frame">
-        <!-- Act 1 (0.0s–2.8s): Exhale -->
-        <section class="act act-1" id="act-1" aria-label="Opening exhale specimen">
-          <p class="specimen-line act1-text fr" id="act1-text" lang="fr">Les petits enfants dorment déjà.</p>
+        <!-- Act 1 (0.00s–3.00s): Boulangerie Exhale -->
+        <section class="act act-1" id="act-1" aria-label="Opening boulangerie specimen">
+          <div class="stamp-slot">
+            <span class="bistro-stamp" id="act1-stamp" aria-hidden="true">OH LÀ LÀ !</span>
+          </div>
+          <p class="specimen-line act1-text fr" id="act1-text" lang="fr">Les croissants chauds sont prêts !</p>
+          <div class="marginalia act1-marginalia" id="act1-marginalia">
+            <div class="bistro-ornament" aria-hidden="true">
+              <span class="ornament-line"></span>
+              <svg class="ornament-star" viewBox="0 0 16 16" width="12" height="12" focusable="false">
+                <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+              </svg>
+              <span class="ornament-line"></span>
+            </div>
+            <p class="caption-text" id="act1-caption">8 silent letters vanish — right inside the font</p>
+          </div>
         </section>
 
-        <!-- Act 2 (2.8s–10.2s): Living Context -->
+        <!-- Act 2 (3.00s–11.10s): En Direct Live Mutations -->
         <section class="act act-2" id="act-2" aria-label="Contextual live mutations">
-          <div class="act2-anchor" id="act2-anchor">
-            <p class="specimen-line act2-text fr" id="act2-text" lang="fr">Les hommes</p>
+          <div class="act2-anchor" id="act2-anchor" data-mut="0">
+            <p class="specimen-line act2-text fr" id="act2-text" lang="fr">Un œuf</p>
           </div>
           <div class="marginalia act2-marginalia" id="act2-marginalia">
-            <div class="mut-pips" aria-hidden="true">
-              <span class="mut-pip" id="mut-pip-0"></span>
-              <span class="mut-pip" id="mut-pip-1"></span>
-              <span class="mut-pip" id="mut-pip-2"></span>
+            <div class="mut-dots" aria-hidden="true">
+              <span class="mut-dot" id="mut-dot-0" data-active="true"></span>
+              <span class="mut-dot" id="mut-dot-1" data-active="false"></span>
+              <span class="mut-dot" id="mut-dot-2" data-active="false"></span>
             </div>
-            <p class="caption-text" id="act2-caption">Liaison → h aspiré</p>
+            <p class="caption-text act2-caption-row" id="act2-caption">
+              <span class="caption-main" id="act2-caption-main">1 egg: say the “f”</span>
+              <span class="caption-pill" id="act2-caption-pill">→  2+ eggs: drop “f” &amp; “s”</span>
+            </p>
           </div>
         </section>
 
-        <!-- Act 3 (10.2s–13.0s): Plain Text & Native Dark Palette -->
-        <section class="act act-3" id="act-3" aria-label="Plain selectable text and dark palette">
-          <p class="specimen-line act3-text fr" id="act3-text" lang="fr">En automne, sept sculpteurs comptent vingt doigts d’or.</p>
+        <!-- Act 3 (11.10s–13.70s): Plain Text & L'Ardoise Dark Chalkboard -->
+        <section class="act act-3" id="act-3" aria-label="Plain selectable text and L'Ardoise dark palette">
+          <p class="specimen-line act3-text fr" id="act3-text" lang="fr">Sept croissants, vingt escargots, deux cafés.</p>
           <div class="marginalia act3-marginalia" id="act3-marginalia">
-            <span class="marginalia-rule" aria-hidden="true"></span>
+            <div class="bistro-ornament" aria-hidden="true">
+              <span class="ornament-line"></span>
+              <svg class="ornament-star" viewBox="0 0 16 16" width="12" height="12" focusable="false">
+                <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+              </svg>
+              <span class="ornament-line"></span>
+            </div>
             <p class="caption-text" id="act3-caption">Plain selectable text · Zero JavaScript spans</p>
           </div>
         </section>
 
-        <!-- Act 4 (13.0s–15.5s): Editorial Colophon -->
+        <!-- Act 4 (13.70s–16.00s): Voilà! Bistro Colophon -->
         <section class="act act-4" id="act-4" aria-label="Muet Sans editorial colophon">
+          <div class="stamp-slot stamp-slot-colophon">
+            <span class="bistro-stamp bistro-stamp-voila" id="act4-stamp" aria-hidden="true">VOILÀ !</span>
+          </div>
           <h1 class="wordmark fr" id="act4-wordmark" lang="fr">Muet Sans</h1>
           <div class="colophon-body" id="act4-meta">
-            <p class="colophon-subtitle">A French typeface that fades silent letters — in OpenType, with zero JavaScript.</p>
-            <span class="colophon-rule" aria-hidden="true"></span>
+            <p class="colophon-subtitle">French silent letters, faded natively in OpenType — zero JavaScript.</p>
+            <div class="bistro-ornament colophon-ornament" aria-hidden="true">
+              <span class="ornament-line ornament-line-wide"></span>
+              <svg class="ornament-star" viewBox="0 0 16 16" width="13" height="13" focusable="false">
+                <path d="M8 0.5 L9.8 6.2 L15.5 8 L9.8 9.8 L8 15.5 L6.2 9.8 L0.5 8 L6.2 6.2 Z" fill="currentColor"/>
+              </svg>
+              <span class="ornament-line ornament-line-wide"></span>
+            </div>
             <div class="colophon-footer">
               <p class="colophon-specs">70.9 KB WOFF2 · GSUB + COLR/CPAL · SIL OFL 1.1</p>
               <p class="colophon-repo">github.com/mejdi14/muet-sans</p>
@@ -84,17 +135,17 @@
         </section>
       </div>
 
-      <!-- Ultra-thin bottom timeline hairline -->
+      <!-- Thin bottom timeline bar -->
       <div class="timeline-track" aria-hidden="true">
         <div class="timeline-fill" id="timeline-fill"></div>
       </div>
     </main>
   </div>
 
-  <!-- Minimal interactive preview controls (hidden completely when ?record=1) -->
+  <!-- Interactive preview controls (hidden completely when ?record=1) -->
   <aside class="preview-hud" id="preview-hud" aria-label="Demo preview controls">
     <button class="hud-btn" id="hud-play" type="button" aria-label="Pause playback">Pause</button>
-    <input class="hud-scrubber" id="hud-scrubber" type="range" min="0" max="15.5" step="0.01" value="0" aria-label="Timeline position">
+    <input class="hud-scrubber" id="hud-scrubber" type="range" min="0" max="16" step="0.01" value="0" aria-label="Timeline position">
     <span class="hud-time" id="hud-time">00.00s</span>
     <button class="hud-btn hud-aspect" id="hud-aspect" type="button" aria-label="Toggle aspect ratio">9:16</button>
   </aside>
