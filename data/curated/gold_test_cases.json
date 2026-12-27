@@ -230,9 +230,11 @@
     },
     {
       "category": "digraphs",
-      "annotated": "chaud",
+      "annotated": "chau[d]",
       "plain": "chaud",
-      "silent_indices": []
+      "silent_indices": [
+        4
+      ]
     },
     {
       "category": "digraphs",
@@ -349,9 +351,11 @@
     },
     {
       "category": "double_consonants",
-      "annotated": "appeler",
+      "annotated": "appele[r]",
       "plain": "appeler",
-      "silent_indices": []
+      "silent_indices": [
+        6
+      ]
     },
     {
       "category": "double_consonants",
@@ -377,9 +381,11 @@
     },
     {
       "category": "double_consonants",
-      "annotated": "d'accord",
+      "annotated": "d'accor[d]",
       "plain": "d'accord",
-      "silent_indices": []
+      "silent_indices": [
+        7
+      ]
     },
     {
       "category": "double_consonants",
@@ -1971,7 +1977,7 @@
     },
     {
       "category": "h_aspire",
-      "annotated": "De[s] [h]ibou[x] dorm[e][n][t] dan[s] le[s] [h]aut[s] arbr[e][s].",
+      "annotated": "De[s] [h]ibou[x] dorm[e][n][t] dan[s] le[s] [h]au[t][s] arbr[e][s].",
       "plain": "Des hiboux dorment dans les hauts arbres.",
       "silent_indices": [
         2,
@@ -1983,6 +1989,7 @@
         22,
         26,
         28,
+        31,
         32,
         38,
         39
@@ -2004,11 +2011,12 @@
     },
     {
       "category": "h_aspire",
-      "annotated": "Il a de[s] [h]omard[s] frai[s] au marché.",
+      "annotated": "Il a de[s] [h]omar[d][s] frai[s] au marché.",
       "plain": "Il a des homards frais au marché.",
       "silent_indices": [
         7,
         9,
+        14,
         15,
         21
       ]
@@ -2260,20 +2268,18 @@
     },
     {
       "category": "contextual_est",
-      "annotated": "La mer e[s][t] au sud-est.",
+      "annotated": "La mer e[s]t au sud-est.",
       "plain": "La mer est au sud-est.",
       "silent_indices": [
-        8,
-        9
+        8
       ]
     },
     {
       "category": "contextual_est",
-      "annotated": "C’e[s][t] un[e] bell[e] journé[e].",
+      "annotated": "C’e[s]t un[e] bell[e] journé[e].",
       "plain": "C’est une belle journée.",
       "silent_indices": [
         3,
-        4,
         8,
         14,
         22
@@ -2366,10 +2372,9 @@
     },
     {
       "category": "internal_silent",
-      "annotated": "J’ai mangé deu[x] œu[f][s] au moi[s] d’[a]oût.",
+      "annotated": "J’ai mangé deux œu[f][s] au moi[s] d’[a]oût.",
       "plain": "J’ai mangé deux œufs au mois d’août.",
       "silent_indices": [
-        14,
         18,
         19,
         27,
@@ -2588,11 +2593,57 @@
         8,
         16
       ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "Il va se dés[h]abille[r] avan[t] d’alle[r] au li[t].",
+      "plain": "Il va se déshabiller avant d’aller au lit.",
+      "silent_indices": [
+        12,
+        19,
+        25,
+        33,
+        40
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Tu as un ami e[t] l’as de piqu[e].",
+      "plain": "Tu as un ami et l’as de pique.",
+      "silent_indices": [
+        14,
+        28
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "« Vien[s] ! » dit-ell[e], e[t] pren[d]s-en un[e] vin[g]tain[e].",
+      "plain": "« Viens ! » dit-elle, et prends-en une vingtaine.",
+      "silent_indices": [
+        6,
+        19,
+        23,
+        29,
+        37,
+        42,
+        47
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "E[s]t-il prê[t] ? Vas-y san[s] craint[e].",
+      "plain": "Est-il prêt ? Vas-y sans crainte.",
+      "silent_indices": [
+        1,
+        10,
+        23,
+        31
+      ]
     }
   ],
   "stats": {
     "word_count": 231,
-    "sentence_count": 63,
+    "sentence_count": 67,
     "categories": [
       "contextual_est",
       "contextual_six_dix",
@@ -2647,9 +2698,10 @@
       "final_e": 1,
       "h_aspire": 7,
       "internal_silent": 4,
-      "liaisons": 10,
+      "liaisons": 13,
       "nasal_vowels": 1,
       "punctuation_elision": 6,
+      "silent_h": 1,
       "uppercase": 4
     }
   }

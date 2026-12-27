@@ -335,7 +335,7 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "stress", "express", "processus", "consensus", "cosmos", "albatros",
         "rhinocéros", "plus", "tous", "os",
         # Additional common everyday French pronounced -s words
-        "as", "alias", "ananas", "angélus", "anus", "argus", "autobus",
+        "alias", "ananas", "angélus", "anus", "argus", "autobus",
         "bloc-notes", "boss", "brutus", "cannabis", "chaos", "chorus", "circus",
         "clitoris", "colis", "compas", "congrès", "corpus", "crésus", "cross",
         "crocus", "cursus", "dermis", "détritus", "eucalyptus", "extasis",
@@ -373,7 +373,7 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "mollusque", "os", "ours", "palmarès", "pédibus", "quadriceps", "synopsis",
         "tacitus", "thérapeutis", "trans", "troy", "ubus", "unisex", "verglas",
         "zéro",
-        "agnus", "altos", "apocryphe", "argus", "as", "atlas", "autobus", "bis",
+        "agnus", "altos", "apocryphe", "argus", "atlas", "autobus", "bis",
         "blocus", "bonus", "brutus", "bus", "cactus", "calvados", "campus",
         "cannabis", "cassis", "chorus", "circus", "colombus", "consensus",
         "corpus", "cosmos", "couscous", "cursus", "dermis", "détritus", "éros",
@@ -563,7 +563,7 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "diner", "dispatcher", "docker", "dollar", "dossier", "drifter", "driver",
         "dropper", "duster", "éther", "ever", "explorer", "eyeliner", "feeder",
         "fer", "fiber", "fighter", "filler", "filter", "finder", "finger",
-        "flipper", "flower", "flusher", "flutter", "folder", "follower", "footer",
+        "flower", "flusher", "flutter", "folder", "follower", "footer",
         "former", "freezer", "geyser", "glacier", "glider", "globe-trotter",
         "golfer", "grabber", "grader", "griller", "grinder", "grocer", "grower",
         "gunner", "hacker", "hamburger", "hamster", "handler", "hanger", "header",
@@ -577,7 +577,7 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "number", "offer", "officer", "opener", "order", "other", "outer",
         "outsider", "over", "owner", "packer", "pager", "painter", "partner",
         "passer", "pepper", "per", "peter", "picker", "pillar", "pincer", "pioneer",
-        "pitcher", "planner", "player", "plumber", "pointer", "poker", "porter",
+        "pitcher", "planner", "player", "plumber", "pointer", "poker",
         "poster", "potter", "pounder", "powder", "power", "prayer", "premier",
         "printer", "producer", "profiler", "provider", "pullover", "pusher",
         "quarter", "quiver", "racer", "radar", "raider", "ranger", "rapper",
@@ -595,7 +595,7 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "stacker", "stager", "stammer", "starter", "steamer", "steeler", "sticker",
         "stinger", "stocker", "stopper", "stranger", "streamer", "striker",
         "stripper", "stroller", "studier", "stuffer", "summer", "super", "supper",
-        "supporter", "surfer", "sweeper", "swimmer", "swinger", "switcher",
+        "surfer", "sweeper", "swimmer", "swinger", "switcher",
         "taker", "tamer", "taner", "tanker", "tapper", "teacher", "teaser",
         "tender", "tester", "thriller", "ticker", "tiler", "timber", "timer",
         "toaster", "toddler", "toner", "topper", "tower", "tracer", "tracker",
@@ -609,13 +609,13 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "fer", "fier", "gangster", "geyser", "hamster", "hier", "hiver", "hyper",
         "inter", "joker", "laser", "leader", "manager", "master", "mer", "poker",
         "poster", "revolver", "scooter", "speaker", "starter", "super", "ver",
-        "bulldozer", "best-seller", "charter", "corner", "dealer", "flipper",
+        "bulldozer", "best-seller", "charter", "corner", "dealer",
         "hamburger", "imposteur", "outlaw", "pull-over", "pullover", "reporter",
-        "scanner", "shampooer", "spoiler", "supporter", "thriller", "tuner",
+        "scanner", "shampooer", "spoiler", "thriller", "tuner",
         "western", "alter ego", "aster", "détecteur", "éther", "foster", "magister",
         "pater", "polyester", "sphincter", "trochanter", "ulster", "weber",
         "before", "bestseller", "charter", "cluster", "container", "corner",
-        "cocker", "cutter", "dealer", "designer", "dossier", "éther", "flipper",
+        "cocker", "cutter", "dealer", "designer", "dossier", "éther",
         "follower", "freezer", "gangster", "geyser", "golfer", "hacker", "hamburger",
         "hamster", "header", "hunter", "imprimer", "insider", "inter", "joker",
         "kicker", "killer", "laser", "leader", "liner", "loser", "lover", "maker",
@@ -624,7 +624,7 @@ PRONOUNCED_CURATED: dict[str, list[str]] = {
         "ranger", "rapper", "reader", "reporter", "revolver", "rider", "rocker",
         "roller", "router", "runner", "scanner", "scooter", "seller", "server",
         "shaker", "shooter", "sniper", "speaker", "sphincter", "spoiler", "sprinter",
-        "starter", "sticker", "stranger", "streamer", "striker", "super", "supporter",
+        "starter", "sticker", "stranger", "streamer", "striker", "super",
         "surfer", "swinger", "teacher", "teaser", "thriller", "ticker", "timer",
         "toaster", "toner", "tracker", "trader", "trailer", "trainer", "trigger",
         "tuner", "twister", "ulster", "user", "ver", "viewer", "washer", "weber",
@@ -658,14 +658,16 @@ REQUIRED_PRONOUNCED: dict[str, set[str]] = {
         "jadis", "gratis", "bis", "iris", "ibis", "métis", "cassis", "tournevis",
         "stress", "express", "processus", "consensus", "cosmos", "albatros",
         "rhinocéros", "plus", "tous", "os",
+        "moeurs", "blues", "pesos", "gus",
     },
     "t": {
         "sept", "huit", "but", "brut", "chut", "zut", "dot", "net", "cet", "mat",
         "fat", "ouest", "test", "strict", "direct", "correct", "contact",
         "impact", "intact", "compact", "yaourt", "short", "shirt", "sprint",
         "scout", "foot", "toast", "exact", "août",
+        "appart",
     },
-    "d": {"sud", "week-end", "stand", "fjord", "raid", "bled", "oued", "lord"},
+    "d": {"sud", "week-end", "stand", "fjord", "raid", "bled", "oued", "lord", "kid"},
     "x": {"index", "six", "dix"},
     "z": {"gaz", "jazz", "fez", "quartz", "hertz", "blitz", "buzz", "quiz"},
     "p": {
@@ -684,8 +686,9 @@ REQUIRED_PRONOUNCED: dict[str, set[str]] = {
         "speaker", "revolver", "hamster", "poster", "master", "starter",
         "scooter", "poker", "joker", "bunker", "gangster", "manager", "cuiller",
         "éther", "geyser", "bulldozer",
+        "ter", "drifter", "führer",
     },
-    "e": {"je", "me", "te", "se", "le", "de", "ne", "ce", "que"},
+    "e": {"je", "me", "te", "se", "le", "de", "ne", "ce", "que", "mme", "mlle", "re"},
     "es": {"les", "des", "mes", "tes", "ses", "ces", "es"},
 }
 
@@ -715,15 +718,15 @@ PRONOUNCED_SUFFIX_DEFS = [
 
 # Cap per category to keep total compact (~300-600 high-value words across all 10 categories)
 CATEGORY_CAPS = {
-    "s": 100,
-    "t": 95,
-    "d": 35,
+    "s": 104,
+    "t": 96,
+    "d": 36,
     "x": 20,
     "z": 25,
     "p": 55,
     "g": 35,
-    "er": 85,
-    "e": 9,
+    "er": 88,
+    "e": 12,
     "es": 7,
 }
 
@@ -885,6 +888,8 @@ def build_pronounced_finals(ipa: dict[str, list[str]], rd: dict[str, list]) -> d
 FORCE_SILENT_WORDS: list[tuple[str, list[int], str, str]] = [
     # Internal p
     ("sept", [2], "internal_p", "p silent; t pronounced (/sɛt/)"),
+    ("septième", [2, 7], "internal_p", "p and final e silent (/sɛtjɛm/)"),
+    ("septièmes", [2, 7, 8], "internal_p", "p, e, and s silent (/sɛtjɛm/)"),
     ("temps", [3, 4], "internal_p", "p and s silent (/tɑ̃/)"),
     ("printemps", [7, 8], "internal_p", "p and s silent (/pʁɛ̃tɑ̃/)"),
     ("longtemps", [3, 7, 8], "internal_p", "g, p, s silent (/lɔ̃tɑ̃/)"),
@@ -941,6 +946,8 @@ FORCE_SILENT_WORDS: list[tuple[str, list[int], str, str]] = [
     ("clefs", [3, 4], "final_f", "f, s silent (/kle/)"),
     ("œufs", [2, 3], "final_f", "standard plural /ø/; singular œuf keeps f"),
     ("bœufs", [3, 4], "final_f", "standard plural /bø/; singular bœuf keeps f"),
+    ("oeufs", [3, 4], "final_f", "ASCII oe variant of œufs; standard plural /ø/"),
+    ("boeufs", [4, 5], "final_f", "ASCII oe variant of bœufs; standard plural /bø/"),
     ("nerf", [3], "final_f", "f silent in ipa-dict & readapt (/nɛʁ/)"),
     ("nerfs", [3, 4], "final_f", "f, s silent (/nɛʁ/)"),
     # l
@@ -967,6 +974,8 @@ FORCE_SILENT_WORDS: list[tuple[str, list[int], str, str]] = [
     ("culs", [2, 3], "final_l", "l, s silent (/ky/)"),
     ("saoul", [1, 4], "final_l", "a, l silent (/su/)"),
     ("saouls", [1, 4, 5], "final_l", "a, l, s silent (/su/)"),
+    ("soûl", [3], "final_l", "l silent (/su/)"),
+    ("soûls", [3, 4], "final_l", "l, s silent (/su/)"),
     # b
     ("plomb", [4], "final_b", "b silent (/plɔ̃/)"),
     ("plombs", [4, 5], "final_b", "b, s silent (/plɔ̃/)"),
@@ -1011,7 +1020,7 @@ FORCE_SILENT_STEMS: list[dict] = [
     {"stem": "condamn", "silent_offsets": [5], "category": "internal_m", "examples": ["condamner", "condamné", "condamnation"]},
     {"stem": "damn", "silent_offsets": [2], "category": "internal_m", "examples": ["damner", "damné", "damnation"]},
     {"stem": "doigt", "silent_offsets": [3], "category": "internal_g", "examples": ["doigt", "doigts", "doigter", "doigté"]},
-    {"stem": "vingt-", "silent_offsets": [3], "category": "internal_g", "examples": ["vingt-deux", "vingt-trois", "vingt-et-un"], "note": "Keep 't' in hyphenated compounds (vingt-et-un..vingt-neuf), fade only 'g'."},
+    {"stem": "vingt", "silent_offsets": [3], "category": "internal_g", "examples": ["vingt", "vingts", "vingtaine", "vingtaines", "vingtième", "vingtièmes", "vingt-deux", "vingt-trois", "vingt-et-un"], "note": "Fade 'g' in vingt and all vingt* derivatives/compounds; keep 't' in hyphenated compounds (vingt-et-un..vingt-neuf) via Stage 1."},
 ]
 
 
@@ -1164,6 +1173,16 @@ EXPLICIT_ENT_VERBS = [
     "influencent", "dansent", "pensent", "dépensent", "compensent",
     "récompensent", "dispensent", "offensent", "recensent",
     "ferment",  # Note: also listed in homographs? Check ipa-dict!
+    # Verified unambiguous common 3pl -ent verbs (0 noun/adj homographs)
+    "semblent", "ressemblent", "tremblent", "rassemblent", "assemblent",
+    "existent", "insistent", "résistent", "persistent", "assistent",
+    "subsistent", "consistent", "valent", "volent", "forment", "transforment",
+    "informent", "calment", "filment", "fument", "allument", "assument",
+    "résument", "consomment", "nomment", "sèment", "estiment", "expriment",
+    "impriment", "suppriment", "animent", "crient", "rient", "prient",
+    "trient", "lient", "plient", "oublient", "étudient", "remercient",
+    "marient", "varient", "foutent", "écoutent", "goûtent", "ajoutent",
+    "doutent", "coûtent", "redoutent",
 ]
 
 # Never-fade 3pl/common short words where -ent is not present (sanity guardrail)
@@ -1577,7 +1596,7 @@ GOLD_WORDS: list[tuple[str, str]] = [
     ("digraphs", "étoil[e]"),
     ("digraphs", "neig[e]"),
     ("digraphs", "bouch[e]"),
-    ("digraphs", "chaud"),
+    ("digraphs", "chau[d]"),
     ("digraphs", "phras[e]"),
 
     # nasal_vowels (12) — never fade an/am/en/em/in/im/on/om/un/um/oin
@@ -1598,11 +1617,11 @@ GOLD_WORDS: list[tuple[str, str]] = [
     ("double_consonants", "bell[e]"),
     ("double_consonants", "femm[e]"),
     ("double_consonants", "donn[e]"),
-    ("double_consonants", "appeler"),
+    ("double_consonants", "appele[r]"),
     ("double_consonants", "cett[e]"),
     ("double_consonants", "terr[e]"),
     ("double_consonants", "poiss[o]n"[:0] + "poisson"),
-    ("double_consonants", "d'accord"),
+    ("double_consonants", "d'accor[d]"),
     ("double_consonants", "effe[t]"),
     ("double_consonants", "abbé"),
 
@@ -1856,9 +1875,9 @@ def build_gold_test_cases() -> dict:
         ("liaisons", "Ils ont un grand appartemen[t]."),
         # h_aspire (7)
         ("h_aspire", "Le[s] [h]éro[s] e[t] le[s] [h]arico[t][s] son[t] sur la tabl[e]."),
-        ("h_aspire", "De[s] [h]ibou[x] dorm[e][n][t] dan[s] le[s] [h]aut[s] arbr[e][s]."),
+        ("h_aspire", "De[s] [h]ibou[x] dorm[e][n][t] dan[s] le[s] [h]au[t][s] arbr[e][s]."),
         ("h_aspire", "Le[s] [h]all[s] son[t] trè[s] gran[d][s]."),
-        ("h_aspire", "Il a de[s] [h]omard[s] frai[s] au marché."),
+        ("h_aspire", "Il a de[s] [h]omar[d][s] frai[s] au marché."),
         ("h_aspire", "Le[s] [h]utt[e][s] son[t] dan[s] la forê[t]."),
         ("h_aspire", "Le[s] onz[e] joueur[s] entr[e][n][t] sur le terrain."),
         ("h_aspire", "Un peti[t] yaourt e[t] un[e] [h]ach[e]."),
@@ -1884,8 +1903,8 @@ def build_gold_test_cases() -> dict:
         ("contextual_est", "Il e[s]t un [h]omm[e] bon."),
         ("contextual_est", "Le soleil se lèv[e] à l’est."),
         ("contextual_est", "Il e[s][t] parti ver[s] le nord-est."),
-        ("contextual_est", "La mer e[s][t] au sud-est."),
-        ("contextual_est", "C’e[s][t] un[e] bell[e] journé[e]."),
+        ("contextual_est", "La mer e[s]t au sud-est."),
+        ("contextual_est", "C’e[s]t un[e] bell[e] journé[e]."),
         # contextual_six_dix (5)
         ("contextual_six_dix", "J’en ai six."),
         ("contextual_six_dix", "Six ami[s] arriv[e][n][t] ici."),
@@ -1895,7 +1914,7 @@ def build_gold_test_cases() -> dict:
         # internal_silent (4)
         ("internal_silent", "Se[p]t [h]eur[e][s] du matin au printem[p][s]."),
         ("internal_silent", "Il com[p]t[e] se[s] doi[g][t][s] en auto[m]n[e]."),
-        ("internal_silent", "J’ai mangé deu[x] œu[f][s] au moi[s] d’[a]oût."),
+        ("internal_silent", "J’ai mangé deux œu[f][s] au moi[s] d’[a]oût."),
         ("internal_silent", "Monsieu[r] port[e] un manteau blan[c]."),
         # uppercase (4)
         ("uppercase", "LES [H]OMM[E][S] PARL[E][N][T] BIEN."),
@@ -1917,6 +1936,11 @@ def build_gold_test_cases() -> dict:
         ("digraphs", "Le cha[t] regard[e] la lun[e] par la fenêtr[e]."),
         ("double_consonants", "Cett[e] bell[e] femm[e] donn[e] un livr[e]."),
         ("ez_verbs", "Parle[z] e[t] écoute[z] avec moi."),
+        # Edge-case regression sentences (désh*, tu as un, l'as, et-block, inversion liaison, vingtaine)
+        ("silent_h", "Il va se dés[h]abille[r] avan[t] d’alle[r] au li[t]."),
+        ("liaisons", "Tu as un ami e[t] l’as de piqu[e]."),
+        ("liaisons", "«\u202fVien[s]\u202f!\u202f» dit-ell[e], e[t] pren[d]s-en un[e] vin[g]tain[e]."),
+        ("liaisons", "E[s]t-il prê[t]\u202f? Vas-y san[s] craint[e]."),
     ]
     # Note two linguistic refinements in the list above:
     # 1. "Trois hôtels" -> 'hôtels' is h muet, so 's' in 'Trois' DOES link: "Trois [h]ôtel[s]..."

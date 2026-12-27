@@ -9,6 +9,7 @@ Implements composite ``.silent`` glyphs, transient ``.keep`` glyphs,
 from __future__ import annotations
 
 import copy
+import struct
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Mapping, Sequence
@@ -37,6 +38,7 @@ FRENCH_LETTERS: tuple[str, ...] = tuple(
 
 SILENT_SUFFIX = ".silent"
 KEEP_SUFFIX = ".keep"
+NOLIAISON_SUFFIX = ".noliaison"
 COMPOSITE_FLAGS = ARGS_ARE_XY_VALUES | ROUND_XY_TO_GRID | USE_MY_METRICS  # 0x0206
 
 DEFAULT_BASE_FONT = Path("data/raw/Geist-Regular.ttf")
@@ -211,6 +213,98 @@ def add_silent_and_keep_glyphs(
             class_defs[base_to_keep[base]] = glyph_class
 
     return base_to_silent, base_to_keep
+
+
+def add_noliaison_spaces(
+    font: TTFont,
+    space_glyphs: Sequence[str],
+    *,
+    suffix: str = NOLIAISON_SUFFIX,
+) -> dict[str, str]:
+    """Add transient empty ``.noliaison`` space glyphs matching base widths."""
+    glyf = font["glyf"]
+    hmtx = font["hmtx"]
+    glyph_order = list(font.getGlyphOrder())
+    existing = set(glyph_order)
+
+    space_to_noliaison: dict[str, str] = {}
+    new_glyphs: list[str] = []
+
+    for base in space_glyphs:
+        if base in space_to_noliaison:
+            continue
+        if base not in glyf:
+            raise KeyError(f"Space glyph {base!r} not found in glyf table")
+        adv, _ = hmtx[base]
+        nl_name = f"{base}{suffix}"
+        space_to_noliaison[base] = nl_name
+        if nl_name not in existing:
+            new_glyphs.append(nl_name)
+            existing.add(nl_name)
+        glyf[nl_name] = _create_empty_glyph()
+        hmtx[nl_name] = (adv, 0)
+
+    if new_glyphs:
+        glyph_order.extend(new_glyphs)
+        font.setGlyphOrder(glyph_order)
+
+    if "GDEF" in font and font["GDEF"].table.GlyphClassDef is not None:
+        class_defs = font["GDEF"].table.GlyphClassDef.classDefs
+        for base, nl_name in space_to_noliaison.items():
+            if base in class_defs:
+                class_defs[nl_name] = class_defs[base]
+
+    return space_to_noliaison
+
+
+def measure_gsub_stats(font: TTFont) -> dict[str, Any]:
+    """Compile ``GSUB`` in memory and report lookup/subtable/offset headroom stats."""
+    table = font["GSUB"].table
+    lookups = table.LookupList.Lookup
+    subtable_count = 0
+    ext_subtable_count = 0
+    for lookup in lookups:
+        for raw_sub in lookup.SubTable:
+            subtable_count += 1
+            if hasattr(raw_sub, "ExtSubTable"):
+                ext_subtable_count += 1
+
+    raw_bytes = font["GSUB"].compile(font)
+    _, _, _, lookup_list_off = struct.unpack_from(">IHHH", raw_bytes, 0)
+    (lookup_count,) = struct.unpack_from(">H", raw_bytes, lookup_list_off)
+    lookup_offsets = [
+        struct.unpack_from(">H", raw_bytes, lookup_list_off + 2 + 2 * i)[0]
+        for i in range(lookup_count)
+    ]
+    max_lookup_off = max(lookup_offsets) if lookup_offsets else 0
+
+    def _feat_indices(tag: str) -> list[int]:
+        return sorted(
+            {
+                idx
+                for rec in table.FeatureList.FeatureRecord
+                if rec.FeatureTag == tag
+                for idx in rec.Feature.LookupListIndex
+            }
+        )
+
+    calt = _feat_indices("calt")
+    rclt = _feat_indices("rclt")
+    liga = _feat_indices("liga")
+    min_liga = min(liga) if liga else None
+
+    return {
+        "lookup_count": lookup_count,
+        "subtable_count": subtable_count,
+        "extension_subtable_count": ext_subtable_count,
+        "gsub_size_bytes": len(raw_bytes),
+        "lookup_list_offset": lookup_list_off,
+        "max_lookup_list_offset": max_lookup_off,
+        "lookup_list_headroom": 65535 - max_lookup_off,
+        "calt_before_liga": (max(calt) < min_liga) if (calt and min_liga is not None) else None,
+        "rclt_before_liga": (max(rclt) < min_liga) if (rclt and min_liga is not None) else None,
+        "post_format": font["post"].formatType if "post" in font else None,
+    }
 
 
 def build_colr_cpal(

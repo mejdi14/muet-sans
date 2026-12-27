@@ -115,17 +115,23 @@
       ]
     },
     {
-      "stem": "vingt-",
+      "stem": "vingt",
       "silent_offsets": [
         3
       ],
       "category": "internal_g",
       "examples": [
+        "vingt",
+        "vingts",
+        "vingtaine",
+        "vingtaines",
+        "vingtième",
+        "vingtièmes",
         "vingt-deux",
         "vingt-trois",
         "vingt-et-un"
       ],
-      "note": "Keep 't' in hyphenated compounds (vingt-et-un..vingt-neuf), fade only 'g'."
+      "note": "Fade 'g' in vingt and all vingt* derivatives/compounds; keep 't' in hyphenated compounds (vingt-et-un..vingt-neuf) via Stage 1."
     }
   ],
   "words": {
@@ -135,6 +141,32 @@
       ],
       "silent_letters": [
         "p"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "septième": {
+      "silent_indices": [
+        2,
+        7
+      ],
+      "silent_letters": [
+        "p",
+        "e"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "septièmes": {
+      "silent_indices": [
+        2,
+        7,
+        8
+      ],
+      "silent_letters": [
+        "p",
+        "e",
+        "s"
       ],
       "category": "internal_p",
       "status": "verified"
@@ -763,6 +795,30 @@
       "category": "final_f",
       "status": "verified_ipa_only"
     },
+    "oeufs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "f",
+        "s"
+      ],
+      "category": "final_f",
+      "status": "verified"
+    },
+    "boeufs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "f",
+        "s"
+      ],
+      "category": "final_f",
+      "status": "verified"
+    },
     "nerf": {
       "silent_indices": [
         3
@@ -1035,6 +1091,28 @@
       ],
       "silent_letters": [
         "a",
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "soûl": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "soûls": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
         "l",
         "s"
       ],
@@ -1568,7 +1646,7 @@
     }
   ],
   "stats": {
-    "word_count": 106,
+    "word_count": 112,
     "stem_count": 10,
     "discrepancy_count": 14
   }

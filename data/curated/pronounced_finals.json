@@ -63,17 +63,18 @@
       "anis",
       "anus",
       "argus",
-      "as",
       "atlas",
       "autobus",
       "biceps",
       "bis",
       "blocus",
+      "blues",
       "bonus",
       "boss",
       "bus",
       "business",
       "cactus",
+      "calvados",
       "campus",
       "cassis",
       "chips",
@@ -91,6 +92,7 @@
       "forceps",
       "gratis",
       "gratos",
+      "gus",
       "hermès",
       "hiatus",
       "humus",
@@ -111,6 +113,7 @@
       "minibus",
       "minus",
       "miss",
+      "moeurs",
       "motus",
       "mucus",
       "mérinos",
@@ -124,6 +127,7 @@
       "papyrus",
       "pathos",
       "pelvis",
+      "pesos",
       "phallus",
       "plexus",
       "plus",
@@ -164,6 +168,7 @@
       "alcootest",
       "antitrust",
       "août",
+      "appart",
       "artefact",
       "azimut",
       "basket",
@@ -258,6 +263,7 @@
       "djihad",
       "fjord",
       "hard",
+      "kid",
       "land",
       "lord",
       "oued",
@@ -373,13 +379,14 @@
       "dealer",
       "designer",
       "docker",
+      "drifter",
       "driver",
       "enfer",
       "feeder",
       "fer",
       "fier",
-      "flipper",
       "freezer",
+      "führer",
       "gangster",
       "geyser",
       "hamster",
@@ -400,7 +407,6 @@
       "pointer",
       "poker",
       "polyester",
-      "porter",
       "poster",
       "quaker",
       "raider",
@@ -418,8 +424,8 @@
       "squatter",
       "starter",
       "super",
-      "supporter",
       "tanker",
+      "ter",
       "thriller",
       "toaster",
       "tuner",
@@ -432,8 +438,11 @@
       "je",
       "le",
       "me",
+      "mlle",
+      "mme",
       "ne",
       "que",
+      "re",
       "se",
       "te"
     ],
@@ -473,14 +482,6 @@
       "ipa": [
         "u",
         "ut"
-      ],
-      "decision": "protect_final"
-    },
-    "as": {
-      "category": "s",
-      "ipa": [
-        "a",
-        "as"
       ],
       "decision": "protect_final"
     },
@@ -587,14 +588,6 @@
       "ipa": [
         "fa",
         "fat"
-      ],
-      "decision": "protect_final"
-    },
-    "flipper": {
-      "category": "er",
-      "ipa": [
-        "flipe",
-        "flipœʁ"
       ],
       "decision": "protect_final"
     },
@@ -729,14 +722,6 @@
       ],
       "decision": "protect_final"
     },
-    "porter": {
-      "category": "er",
-      "ipa": [
-        "pɔʁte",
-        "pɔʁtɛʁ"
-      ],
-      "decision": "protect_final"
-    },
     "poster": {
       "category": "er",
       "ipa": [
@@ -815,14 +800,6 @@
       "ipa": [
         "sɥe",
         "sɥɛz"
-      ],
-      "decision": "protect_final"
-    },
-    "supporter": {
-      "category": "er",
-      "ipa": [
-        "sypɔʁte",
-        "sypɔʁtɛʁ"
       ],
       "decision": "protect_final"
     },
@@ -914,21 +891,21 @@
     ]
   },
   "stats": {
-    "total_words": 371,
+    "total_words": 380,
     "per_category": {
-      "s": 100,
-      "t": 92,
-      "d": 15,
+      "s": 104,
+      "t": 93,
+      "d": 16,
       "x": 5,
       "z": 13,
       "p": 43,
       "g": 17,
       "er": 70,
-      "e": 9,
+      "e": 12,
       "es": 7
     },
     "safe_suffix_count": 6,
-    "ambiguous_count": 52,
+    "ambiguous_count": 48,
     "curated_rejected_as_silent": 136
   }
 }
