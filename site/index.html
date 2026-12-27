@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-depth="std" data-faded="true">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muet Sans — French typeface that fades silent letters</title>
+  <meta name="description" content="Muet Sans is an open-source French sans-serif OpenType font that fades silent letters automatically using GSUB, COLR v0, and CPAL v1—with zero JavaScript.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="preload" href="./fonts/MuetSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('muet-sans-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.dataset.theme = saved;
+        }
+      } catch (e) {}
+      if (!window.matchMedia || !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        document.documentElement.dataset.reveal = 'hold';
+      }
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark fr" lang="fr" href="#top" aria-label="Muet Sans">Muet Sans</a>
+      <nav class="header-nav" aria-label="Primary">
+        <a class="nav-link" href="./fonts/MuetSans-Regular.ttf" download="MuetSans-Regular.ttf">Download TTF</a>
+        <a class="nav-link" href="./fonts/MuetSans-Regular.woff2" download="MuetSans-Regular.woff2">WOFF2</a>
+        <button class="nav-button" type="button" id="theme-toggle" aria-label="Switch color theme" aria-pressed="false">Dark</button>
+        <a class="nav-link" href="https://github.com/mejdi14/muet-sans" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="specimen-section" aria-label="Interactive French specimen playground">
+      <div class="container">
+        <label for="specimen" class="sr-only">Type or edit French text to preview Muet Sans</label>
+        <textarea
+          id="specimen"
+          class="specimen-input fr"
+          lang="fr"
+          spellcheck="false"
+          autocapitalize="sentences"
+          rows="2"
+        >Les hommes et les héros parlent beaucoup, mais leurs petits enfants dorment déjà.</textarea>
+
+        <div class="toolbar" role="region" aria-label="Specimen controls">
+          <div class="toolbar-primary">
+            <label class="switch-control" for="fade-toggle">
+              <input class="switch-input" type="checkbox" id="fade-toggle" role="switch" checked>
+              <span class="switch-track" aria-hidden="true">
+                <span class="switch-thumb"></span>
+              </span>
+              <span class="switch-label">Fade silent letters</span>
+            </label>
+
+            <button class="control-button" type="button" id="compare-toggle" aria-expanded="false" aria-controls="compare-panel">
+              Split compare
+            </button>
+          </div>
+
+          <div class="toolbar-secondary">
+            <div class="size-control">
+              <label class="control-label" for="size-slider">Size</label>
+              <input class="size-slider" type="range" id="size-slider" min="24" max="88" step="1" value="52">
+              <output class="size-value" id="size-output" for="size-slider">52px</output>
+            </div>
+
+            <div class="segmented" role="group" aria-label="Fade depth">
+              <button class="seg-button" type="button" data-depth="soft" aria-pressed="false">Soft</button>
+              <button class="seg-button" type="button" data-depth="std" aria-pressed="true">Standard</button>
+              <button class="seg-button" type="button" data-depth="ghost" aria-pressed="false">Ghost</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="examples-strip" role="group" aria-label="Curated French examples">
+          <button class="example-chip fr" type="button" lang="fr" data-example="Les hommes et les héros parlent aux amis." aria-pressed="false">Liaisons</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="Ils parlent, elles mangent, mais les enfants dorment souvent." aria-pressed="false">Verbes en -ent</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="Le président est content ; ils président et elles content." aria-pressed="false">Homographes</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="En automne, sept sculpteurs comptent vingt doigts d’or." aria-pressed="false">Lettres internes</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="Mon fils voit un ours dans le bus au mois de mars." aria-pressed="false">Exceptions</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="J’en ai six : six chats gris et six amis heureux." aria-pressed="false">Six &amp; dix</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="Il est parti vers le nord-est et la mer est au sud-est." aria-pressed="false">Est &amp; boussole</button>
+          <button class="example-chip fr" type="button" lang="fr" data-example="«&#x202F;Bonjour, monsieur&#x202F;!&#x202F;» dit-elle. Qu’est-ce qu’ils disent&#x202F;?" aria-pressed="false">Inversions</button>
+        </div>
+
+        <p class="specimen-note">
+          Every faded letter comes from <span class="inline-font-name">MuetSans-Regular.woff2</span> with zero JavaScript. Copy and paste any line above to keep exact French spelling.
+        </p>
+
+        <div class="compare-panel" id="compare-panel" hidden>
+          <div class="compare-grid">
+            <div class="compare-col">
+              <div class="compare-heading">Normal spelling</div>
+              <p class="compare-text compare-plain" id="compare-plain" lang="fr"></p>
+            </div>
+            <div class="compare-col">
+              <div class="compare-heading">Muet Sans</div>
+              <p class="compare-text compare-muet fr" id="compare-muet" lang="fr"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="anatomy-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="anatomy-heading" class="section-title">Contextual fading in four pairs</h2>
+          <p class="section-lead">Each phrase below is plain text rendered directly with Muet Sans—no markup around individual letters.</p>
+        </div>
+
+        <div class="anatomy-list">
+          <div class="anatomy-row">
+            <div class="anatomy-pair">
+              <span class="anatomy-word fr" lang="fr">Les hommes</span>
+              <span class="anatomy-divider" aria-hidden="true">/</span>
+              <span class="anatomy-word fr" lang="fr">Les héros</span>
+            </div>
+            <p class="anatomy-desc">The liaison s stays solid before silent h muet, then fades before aspirated h aspiré.</p>
+          </div>
+
+          <div class="anatomy-row">
+            <div class="anatomy-pair">
+              <span class="anatomy-word fr" lang="fr">Ils président</span>
+              <span class="anatomy-divider" aria-hidden="true">/</span>
+              <span class="anatomy-word fr" lang="fr">Le président</span>
+            </div>
+            <p class="anatomy-desc">The plural verb ending -ent fades after ils; the noun ending keeps en audible.</p>
+          </div>
+
+          <div class="anatomy-row">
+            <div class="anatomy-pair">
+              <span class="anatomy-word fr" lang="fr">Six chats</span>
+              <span class="anatomy-divider" aria-hidden="true">/</span>
+              <span class="anatomy-word fr" lang="fr">Six amis</span>
+            </div>
+            <p class="anatomy-desc">Final x fades before a consonant and returns in full ink for the liaison before a vowel.</p>
+          </div>
+
+          <div class="anatomy-row">
+            <div class="anatomy-pair">
+              <span class="anatomy-word fr" lang="fr">C’est vrai</span>
+              <span class="anatomy-divider" aria-hidden="true">/</span>
+              <span class="anatomy-word fr" lang="fr">Nord-est</span>
+            </div>
+            <p class="anatomy-desc">The verb est fades st while the compass point keeps every letter intact.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="architecture-heading">
+      <div class="container two-col">
+        <div class="prose-col">
+          <h2 id="architecture-heading" class="section-title">How it works inside the font</h2>
+          <p class="prose">
+            Muet Sans is built on Geist Regular (SIL OFL 1.1). Rather than rewriting text or injecting spans, all silent-letter logic is compiled directly into OpenType shaping and color font tables, so selection, search, screen readers, and copy-paste remain untouched.
+          </p>
+          <p class="prose">
+            A six-stage <code>GSUB</code> pipeline runs under <code>calt</code> and <code>rclt</code> before <code>liga</code> so ligatures such as fi and fl never mask surrounding context:
+          </p>
+          <ol class="pipeline-list">
+            <li>Incremental shaping guard keeps live browser editing accurate across whole words.</li>
+            <li>Exception protection marks pronounced words as transient <code>.keep</code> glyphs.</li>
+            <li>Targeted overrides fade internal silent letters and verified third-person plural verbs.</li>
+            <li>Productive French phonological rules fade silent codas using word-boundary lookahead.</li>
+            <li>Contextual liaisons restore silent consonants before vowels and h muet while honoring h aspiré exclusions.</li>
+            <li>Cleanup normalizes remaining <code>.keep</code> glyphs back to their standard forms.</li>
+          </ol>
+          <p class="prose">
+            Silent glyphs paint through <code>COLR</code> v0 and <code>CPAL</code> v1 across Chrome, Firefox, Safari, macOS, Windows, and Linux. Renderers without color-font support fall back cleanly to TrueType composite outlines in <code>glyf</code>, and <code>GPOS</code> PairPos extension copies exact kerning classes and pairs to every faded glyph for zero width drift.
+          </p>
+        </div>
+
+        <div class="prose-col">
+          <h2 id="benchmarks-heading" class="section-title">Measured benchmarks and limits</h2>
+          <dl class="metrics-list">
+            <div class="metric-row">
+              <dt class="metric-label">Font size</dt>
+              <dd class="metric-value">70.9 KB WOFF2, 188 KB TTF</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-label">Shaping tables</dt>
+              <dd class="metric-value">1,569 contextual rules across 165 lookups</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-label">Held-out Lexique383 top 10,000</dt>
+              <dd class="metric-value">99.89% exact-word match, 99.99% character precision</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-label">Frequency-weighted precision</dt>
+              <dd class="metric-value">100.00% on unambiguous held-out words</dd>
+            </div>
+            <div class="metric-row">
+              <dt class="metric-label">Curated French gold suite</dt>
+              <dd class="metric-value">298 / 298 passing (100%)</dd>
+            </div>
+          </dl>
+
+          <p class="prose">
+            OpenType shaping is strictly local and finite-state, with clear boundaries we keep visible:
+          </p>
+          <ul class="limits-list">
+            <li>Arbitrary sentence-level syntax—such as non-pronoun subject homographs ending in -ent—cannot be parsed inside a font.</li>
+            <li>Optional regional schwas vary by speaker and stay conservatively visible.</li>
+            <li>Rare proper nouns and loanwords outside the curated sets follow general spelling rules.</li>
+            <li>Cross-line liaisons stop at line breaks because shapers process each visual line independently.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="install-heading">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="install-heading" class="section-title">Install and use on the web</h2>
+          <p class="section-lead">Load the WOFF2 file directly and turn off contextual alternates on non-French UI copy so English words stay completely solid.</p>
+        </div>
+
+        <div class="download-actions">
+          <a class="button-primary" href="./fonts/MuetSans-Regular.ttf" download="MuetSans-Regular.ttf">Download TTF (188 KB)</a>
+          <a class="button-secondary" href="./fonts/MuetSans-Regular.woff2" download="MuetSans-Regular.woff2">Download WOFF2 (70.9 KB)</a>
+        </div>
+
+        <div class="code-panel">
+          <div class="code-bar">
+            <span class="code-title">CSS integration</span>
+            <button class="copy-button" type="button" id="copy-css">Copy CSS</button>
+          </div>
+          <pre class="code-block"><code id="css-snippet">@font-face {
+  font-family: "Muet Sans";
+  src: url("./fonts/MuetSans-Regular.woff2") format("woff2"),
+       url("./fonts/MuetSans-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-palette-values --muet-light {
+  font-family: "Muet Sans";
+  base-palette: 0;
+  override-colors: 0 #11182740;
+}
+
+@font-palette-values --muet-dark {
+  font-family: "Muet Sans";
+  base-palette: 0;
+  override-colors: 0 #F3F4F647;
+}
+
+/* Keep French prose with calt/rclt enabled */
+[lang="fr"] {
+  font-family: "Muet Sans", system-ui, sans-serif;
+  font-feature-settings: "calt" 1, "rclt" 1;
+  font-palette: --muet-light;
+}
+
+/* Disable contextual fading on English UI chrome */
+:lang(en) {
+  font-feature-settings: "calt" 0, "rclt" 0;
+}</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <span class="fr" lang="fr">Muet Sans</span> is licensed under SIL OFL 1.1 (derived from Geist by Vercel). Build tooling and site code are MIT licensed.
+      </p>
+      <div class="footer-links">
+        <a class="nav-link" href="./OFL.txt">OFL.txt</a>
+        <a class="nav-link" href="https://github.com/mejdi14/muet-sans" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
