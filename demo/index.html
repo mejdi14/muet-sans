@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-aspect="16x9" data-record="0">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Muet Sans — Specimen Reel</title>
+  <link rel="preload" href="../dist/MuetSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./demo.css">
+</head>
+<body>
+  <div class="viewport" id="viewport">
+    <main class="stage" id="stage" aria-label="Muet Sans kinetic typography specimen">
+      <!-- Subtle Swiss-editorial corner registration hairlines -->
+      <div class="reg-marks" aria-hidden="true">
+        <span class="reg-mark reg-tl"></span>
+        <span class="reg-mark reg-tr"></span>
+        <span class="reg-mark reg-bl"></span>
+        <span class="reg-mark reg-br"></span>
+      </div>
+
+      <!-- Quiet editorial top header (non-French metadata: calt 0, rclt 0) -->
+      <header class="stage-header">
+        <div class="phase-meta">
+          <span class="phase-index" id="phase-index">01 / 04</span>
+          <span class="phase-divider" aria-hidden="true"></span>
+          <span class="phase-label" id="phase-label">EXHALE</span>
+        </div>
+        <div class="folio-tag" id="folio-tag">Muet Sans · Regular</div>
+      </header>
+
+      <!-- Shared backdrop selection layer & live caret overlay (measured via Range, zero spans in French text) -->
+      <div class="selection-layer" id="selection-layer" aria-hidden="true">
+        <div class="selection-rect"></div>
+        <div class="selection-rect"></div>
+        <div class="selection-rect"></div>
+        <div class="selection-rect"></div>
+        <div class="selection-rect"></div>
+        <div class="selection-rect"></div>
+      </div>
+      <div class="caret" id="caret" aria-hidden="true"></div>
+
+      <!-- Center specimen stage: 4 overlaid acts, each French string is a single unbroken text node -->
+      <div class="acts-frame">
+        <!-- Act 1 (0.0s–2.8s): Exhale -->
+        <section class="act act-1" id="act-1" aria-label="Opening exhale specimen">
+          <p class="specimen-line act1-text fr" id="act1-text" lang="fr">Les petits enfants dorment déjà.</p>
+        </section>
+
+        <!-- Act 2 (2.8s–10.2s): Living Context -->
+        <section class="act act-2" id="act-2" aria-label="Contextual live mutations">
+          <div class="act2-anchor" id="act2-anchor">
+            <p class="specimen-line act2-text fr" id="act2-text" lang="fr">Les hommes</p>
+          </div>
+          <div class="marginalia act2-marginalia" id="act2-marginalia">
+            <div class="mut-pips" aria-hidden="true">
+              <span class="mut-pip" id="mut-pip-0"></span>
+              <span class="mut-pip" id="mut-pip-1"></span>
+              <span class="mut-pip" id="mut-pip-2"></span>
+            </div>
+            <p class="caption-text" id="act2-caption">Liaison → h aspiré</p>
+          </div>
+        </section>
+
+        <!-- Act 3 (10.2s–13.0s): Plain Text & Native Dark Palette -->
+        <section class="act act-3" id="act-3" aria-label="Plain selectable text and dark palette">
+          <p class="specimen-line act3-text fr" id="act3-text" lang="fr">En automne, sept sculpteurs comptent vingt doigts d’or.</p>
+          <div class="marginalia act3-marginalia" id="act3-marginalia">
+            <span class="marginalia-rule" aria-hidden="true"></span>
+            <p class="caption-text" id="act3-caption">Plain selectable text · Zero JavaScript spans</p>
+          </div>
+        </section>
+
+        <!-- Act 4 (13.0s–15.5s): Editorial Colophon -->
+        <section class="act act-4" id="act-4" aria-label="Muet Sans editorial colophon">
+          <h1 class="wordmark fr" id="act4-wordmark" lang="fr">Muet Sans</h1>
+          <div class="colophon-body" id="act4-meta">
+            <p class="colophon-subtitle">A French typeface that fades silent letters — in OpenType, with zero JavaScript.</p>
+            <span class="colophon-rule" aria-hidden="true"></span>
+            <div class="colophon-footer">
+              <p class="colophon-specs">70.9 KB WOFF2 · GSUB + COLR/CPAL · SIL OFL 1.1</p>
+              <p class="colophon-repo">github.com/mejdi14/muet-sans</p>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Ultra-thin bottom timeline hairline -->
+      <div class="timeline-track" aria-hidden="true">
+        <div class="timeline-fill" id="timeline-fill"></div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Minimal interactive preview controls (hidden completely when ?record=1) -->
+  <aside class="preview-hud" id="preview-hud" aria-label="Demo preview controls">
+    <button class="hud-btn" id="hud-play" type="button" aria-label="Pause playback">Pause</button>
+    <input class="hud-scrubber" id="hud-scrubber" type="range" min="0" max="15.5" step="0.01" value="0" aria-label="Timeline position">
+    <span class="hud-time" id="hud-time">00.00s</span>
+    <button class="hud-btn hud-aspect" id="hud-aspect" type="button" aria-label="Toggle aspect ratio">9:16</button>
+  </aside>
+
+  <script src="./demo.js"></script>
+</body>
+</html>
