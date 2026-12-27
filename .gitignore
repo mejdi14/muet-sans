@@ -12,6 +12,9 @@ node_modules/
 data/raw/
 build/tmp/
 
+# Rendered demo videos and contact sheets (reproducible via scripts/record_demo.py)
+demo/out/
+
 # OS & editor
 .DS_Store
 *.swp

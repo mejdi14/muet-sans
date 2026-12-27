@@ -227,7 +227,7 @@ html[data-record="0"] .stage {
 }
 
 .phase-index {
-  font-size: 16px;
+  font-size: 19px;
   line-height: 1;
   letter-spacing: 0.06em;
   font-variant-numeric: tabular-nums;
@@ -242,14 +242,14 @@ html[data-record="0"] .stage {
 }
 
 .phase-label {
-  font-size: 15px;
+  font-size: 18px;
   line-height: 1;
   letter-spacing: 0.16em;
   color: var(--ink);
 }
 
 .folio-tag {
-  font-size: 16px;
+  font-size: 19px;
   line-height: 1;
   letter-spacing: -0.01em;
   color: var(--muted);
@@ -261,11 +261,11 @@ html[data-aspect="9x16"] .stage-header {
 
 html[data-aspect="9x16"] .phase-index,
 html[data-aspect="9x16"] .folio-tag {
-  font-size: 20px;
+  font-size: 22px;
 }
 
 html[data-aspect="9x16"] .phase-label {
-  font-size: 18px;
+  font-size: 20px;
 }
 
 /* ==========================================================================
@@ -428,7 +428,7 @@ html[data-aspect="9x16"] .act2-text {
 
 .caption-text {
   margin: 0;
-  font-size: 24px;
+  font-size: 28px;
   line-height: 1.35;
   letter-spacing: -0.005em;
   color: var(--muted);
@@ -446,7 +446,7 @@ html[data-aspect="9x16"] .mut-pip {
 }
 
 html[data-aspect="9x16"] .caption-text {
-  font-size: 28px;
+  font-size: 32px;
   max-width: 780px;
 }
 
@@ -496,11 +496,12 @@ html[data-aspect="9x16"] .act3-text {
 
 .colophon-subtitle {
   margin: 0;
-  max-width: 920px;
-  font-size: 28px;
+  max-width: 860px;
+  font-size: 32px;
   line-height: 1.42;
   letter-spacing: -0.012em;
   color: var(--muted);
+  text-wrap: balance;
 }
 
 .colophon-rule {
@@ -520,7 +521,7 @@ html[data-aspect="9x16"] .act3-text {
 
 .colophon-specs {
   margin: 0;
-  font-size: 19px;
+  font-size: 22px;
   line-height: 1.3;
   letter-spacing: 0.04em;
   color: var(--muted);
@@ -529,7 +530,7 @@ html[data-aspect="9x16"] .act3-text {
 
 .colophon-repo {
   margin: 0;
-  font-size: 20px;
+  font-size: 24px;
   line-height: 1.3;
   letter-spacing: -0.01em;
   color: var(--ink);
@@ -545,7 +546,7 @@ html[data-aspect="9x16"] .colophon-body {
 
 html[data-aspect="9x16"] .colophon-subtitle {
   max-width: 780px;
-  font-size: 34px;
+  font-size: 36px;
   line-height: 1.45;
 }
 
@@ -555,13 +556,13 @@ html[data-aspect="9x16"] .colophon-rule {
 }
 
 html[data-aspect="9x16"] .colophon-specs {
-  font-size: 22px;
+  font-size: 25px;
   max-width: 780px;
   line-height: 1.45;
 }
 
 html[data-aspect="9x16"] .colophon-repo {
-  font-size: 25px;
+  font-size: 28px;
 }
 
 /* ==========================================================================
