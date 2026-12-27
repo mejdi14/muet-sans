@@ -1,0 +1,1575 @@
+{
+  "description": "Verified French words and stems with internal or non-default-final silent letters.",
+  "stems": [
+    {
+      "stem": "compt",
+      "silent_offsets": [
+        3
+      ],
+      "category": "internal_p",
+      "examples": [
+        "compte",
+        "compter",
+        "comptes",
+        "compteur",
+        "comptable"
+      ]
+    },
+    {
+      "stem": "bapt",
+      "silent_offsets": [
+        2
+      ],
+      "category": "internal_p",
+      "examples": [
+        "baptême",
+        "baptiser",
+        "baptiste",
+        "baptismal"
+      ]
+    },
+    {
+      "stem": "sculpt",
+      "silent_offsets": [
+        4
+      ],
+      "category": "internal_p",
+      "examples": [
+        "sculpter",
+        "sculpture",
+        "sculpteur",
+        "sculpté"
+      ]
+    },
+    {
+      "stem": "dompt",
+      "silent_offsets": [
+        3
+      ],
+      "category": "internal_p",
+      "examples": [
+        "dompter",
+        "dompteur",
+        "dompté"
+      ]
+    },
+    {
+      "stem": "exempt",
+      "silent_offsets": [
+        4
+      ],
+      "category": "internal_p",
+      "examples": [
+        "exempt",
+        "exempter",
+        "exempté"
+      ]
+    },
+    {
+      "stem": "prompt",
+      "silent_offsets": [
+        4
+      ],
+      "category": "internal_p",
+      "examples": [
+        "prompt",
+        "promptement",
+        "promptitude"
+      ]
+    },
+    {
+      "stem": "condamn",
+      "silent_offsets": [
+        5
+      ],
+      "category": "internal_m",
+      "examples": [
+        "condamner",
+        "condamné",
+        "condamnation"
+      ]
+    },
+    {
+      "stem": "damn",
+      "silent_offsets": [
+        2
+      ],
+      "category": "internal_m",
+      "examples": [
+        "damner",
+        "damné",
+        "damnation"
+      ]
+    },
+    {
+      "stem": "doigt",
+      "silent_offsets": [
+        3
+      ],
+      "category": "internal_g",
+      "examples": [
+        "doigt",
+        "doigts",
+        "doigter",
+        "doigté"
+      ]
+    },
+    {
+      "stem": "vingt-",
+      "silent_offsets": [
+        3
+      ],
+      "category": "internal_g",
+      "examples": [
+        "vingt-deux",
+        "vingt-trois",
+        "vingt-et-un"
+      ],
+      "note": "Keep 't' in hyphenated compounds (vingt-et-un..vingt-neuf), fade only 'g'."
+    }
+  ],
+  "words": {
+    "sept": {
+      "silent_indices": [
+        2
+      ],
+      "silent_letters": [
+        "p"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "temps": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "p",
+        "s"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "printemps": {
+      "silent_indices": [
+        7,
+        8
+      ],
+      "silent_letters": [
+        "p",
+        "s"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "longtemps": {
+      "silent_indices": [
+        3,
+        7,
+        8
+      ],
+      "silent_letters": [
+        "g",
+        "p",
+        "s"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "corps": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "p",
+        "s"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "prompt": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "p",
+        "t"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "prompts": {
+      "silent_indices": [
+        4,
+        5,
+        6
+      ],
+      "silent_letters": [
+        "p",
+        "t",
+        "s"
+      ],
+      "category": "internal_p",
+      "status": "verified"
+    },
+    "automne": {
+      "silent_indices": [
+        4,
+        6
+      ],
+      "silent_letters": [
+        "m",
+        "e"
+      ],
+      "category": "internal_m",
+      "status": "verified"
+    },
+    "doigt": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "g",
+        "t"
+      ],
+      "category": "internal_g",
+      "status": "verified"
+    },
+    "doigts": {
+      "silent_indices": [
+        3,
+        4,
+        5
+      ],
+      "silent_letters": [
+        "g",
+        "t",
+        "s"
+      ],
+      "category": "internal_g",
+      "status": "verified"
+    },
+    "vingt": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "g",
+        "t"
+      ],
+      "category": "internal_g",
+      "status": "verified"
+    },
+    "vingts": {
+      "silent_indices": [
+        3,
+        4,
+        5
+      ],
+      "silent_letters": [
+        "g",
+        "t",
+        "s"
+      ],
+      "category": "internal_g",
+      "status": "verified_ipa_only"
+    },
+    "blanc": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "blancs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "franc": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "francs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "banc": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "bancs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "tronc": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "troncs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "jonc": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "joncs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "flanc": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "flancs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "tabac": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "tabacs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "estomac": {
+      "silent_indices": [
+        6
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "estomacs": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "croc": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "crocs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "accroc": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "accrocs": {
+      "silent_indices": [
+        5,
+        6
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "escroc": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "escrocs": {
+      "silent_indices": [
+        5,
+        6
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "porc": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "porcs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "clerc": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "clercs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "caoutchouc": {
+      "silent_indices": [
+        9
+      ],
+      "silent_letters": [
+        "c"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "caoutchoucs": {
+      "silent_indices": [
+        9,
+        10
+      ],
+      "silent_letters": [
+        "c",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "respect": {
+      "silent_indices": [
+        5,
+        6
+      ],
+      "silent_letters": [
+        "c",
+        "t"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "respects": {
+      "silent_indices": [
+        5,
+        6,
+        7
+      ],
+      "silent_letters": [
+        "c",
+        "t",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "aspect": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "c",
+        "t"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "aspects": {
+      "silent_indices": [
+        4,
+        5,
+        6
+      ],
+      "silent_letters": [
+        "c",
+        "t",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "instinct": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "c",
+        "t"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "instincts": {
+      "silent_indices": [
+        6,
+        7,
+        8
+      ],
+      "silent_letters": [
+        "c",
+        "t",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "distinct": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "c",
+        "t"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "distincts": {
+      "silent_indices": [
+        6,
+        7,
+        8
+      ],
+      "silent_letters": [
+        "c",
+        "t",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "succinct": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "c",
+        "t"
+      ],
+      "category": "final_c",
+      "status": "verified"
+    },
+    "succincts": {
+      "silent_indices": [
+        6,
+        7,
+        8
+      ],
+      "silent_letters": [
+        "c",
+        "t",
+        "s"
+      ],
+      "category": "final_c",
+      "status": "verified_ipa_only"
+    },
+    "clef": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "f"
+      ],
+      "category": "final_f",
+      "status": "verified"
+    },
+    "clefs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "f",
+        "s"
+      ],
+      "category": "final_f",
+      "status": "verified"
+    },
+    "œufs": {
+      "silent_indices": [
+        2,
+        3
+      ],
+      "silent_letters": [
+        "f",
+        "s"
+      ],
+      "category": "final_f",
+      "status": "verified_ipa_only"
+    },
+    "bœufs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "f",
+        "s"
+      ],
+      "category": "final_f",
+      "status": "verified_ipa_only"
+    },
+    "nerf": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "f"
+      ],
+      "category": "final_f",
+      "status": "verified"
+    },
+    "nerfs": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "f",
+        "s"
+      ],
+      "category": "final_f",
+      "status": "verified"
+    },
+    "fils": {
+      "silent_indices": [
+        2
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "internal_l",
+      "status": "verified"
+    },
+    "outil": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "outils": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "fusil": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "fusils": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "gentil": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "gentils": {
+      "silent_indices": [
+        5,
+        6
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "persil": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "sourcil": {
+      "silent_indices": [
+        6
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "sourcils": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "nombril": {
+      "silent_indices": [
+        6
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "curated_override"
+    },
+    "nombrils": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "curated_override"
+    },
+    "baril": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "curated_override"
+    },
+    "barils": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "curated_override"
+    },
+    "chenil": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "curated_override"
+    },
+    "chenils": {
+      "silent_indices": [
+        5,
+        6
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "curated_override"
+    },
+    "fournil": {
+      "silent_indices": [
+        6
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "fournils": {
+      "silent_indices": [
+        6,
+        7
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified_ipa_only"
+    },
+    "pouls": {
+      "silent_indices": [
+        3,
+        4
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "cul": {
+      "silent_indices": [
+        2
+      ],
+      "silent_letters": [
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "culs": {
+      "silent_indices": [
+        2,
+        3
+      ],
+      "silent_letters": [
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "saoul": {
+      "silent_indices": [
+        1,
+        4
+      ],
+      "silent_letters": [
+        "a",
+        "l"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "saouls": {
+      "silent_indices": [
+        1,
+        4,
+        5
+      ],
+      "silent_letters": [
+        "a",
+        "l",
+        "s"
+      ],
+      "category": "final_l",
+      "status": "verified"
+    },
+    "plomb": {
+      "silent_indices": [
+        4
+      ],
+      "silent_letters": [
+        "b"
+      ],
+      "category": "final_b",
+      "status": "verified"
+    },
+    "plombs": {
+      "silent_indices": [
+        4,
+        5
+      ],
+      "silent_letters": [
+        "b",
+        "s"
+      ],
+      "category": "final_b",
+      "status": "verified"
+    },
+    "aplomb": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "b"
+      ],
+      "category": "final_b",
+      "status": "verified"
+    },
+    "monsieur": {
+      "silent_indices": [
+        7
+      ],
+      "silent_letters": [
+        "r"
+      ],
+      "category": "final_r",
+      "status": "verified"
+    },
+    "messieurs": {
+      "silent_indices": [
+        7,
+        8
+      ],
+      "silent_letters": [
+        "r",
+        "s"
+      ],
+      "category": "final_r",
+      "status": "verified"
+    },
+    "gars": {
+      "silent_indices": [
+        2,
+        3
+      ],
+      "silent_letters": [
+        "r",
+        "s"
+      ],
+      "category": "final_r",
+      "status": "verified"
+    },
+    "est": {
+      "silent_indices": [
+        1,
+        2
+      ],
+      "silent_letters": [
+        "s",
+        "t"
+      ],
+      "category": "internal_s",
+      "status": "verified"
+    },
+    "lesquels": {
+      "silent_indices": [
+        2,
+        7
+      ],
+      "silent_letters": [
+        "s",
+        "s"
+      ],
+      "category": "internal_s",
+      "status": "verified"
+    },
+    "desquels": {
+      "silent_indices": [
+        2,
+        7
+      ],
+      "silent_letters": [
+        "s",
+        "s"
+      ],
+      "category": "internal_s",
+      "status": "verified"
+    },
+    "lesquelles": {
+      "silent_indices": [
+        2,
+        8,
+        9
+      ],
+      "silent_letters": [
+        "s",
+        "e",
+        "s"
+      ],
+      "category": "internal_s",
+      "status": "verified"
+    },
+    "desquelles": {
+      "silent_indices": [
+        2,
+        8,
+        9
+      ],
+      "silent_letters": [
+        "s",
+        "e",
+        "s"
+      ],
+      "category": "internal_s",
+      "status": "verified"
+    },
+    "oignon": {
+      "silent_indices": [
+        1
+      ],
+      "silent_letters": [
+        "i"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "oignons": {
+      "silent_indices": [
+        1,
+        6
+      ],
+      "silent_letters": [
+        "i",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "août": {
+      "silent_indices": [
+        0
+      ],
+      "silent_letters": [
+        "a"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "paon": {
+      "silent_indices": [
+        1
+      ],
+      "silent_letters": [
+        "a"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "paons": {
+      "silent_indices": [
+        1,
+        4
+      ],
+      "silent_letters": [
+        "a",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "faon": {
+      "silent_indices": [
+        1
+      ],
+      "silent_letters": [
+        "a"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "faons": {
+      "silent_indices": [
+        1,
+        4
+      ],
+      "silent_letters": [
+        "a",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "taon": {
+      "silent_indices": [
+        1
+      ],
+      "silent_letters": [
+        "a"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "taons": {
+      "silent_indices": [
+        1,
+        4
+      ],
+      "silent_letters": [
+        "a",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "curated_override"
+    },
+    "paiement": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "e"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "paiements": {
+      "silent_indices": [
+        3,
+        8
+      ],
+      "silent_letters": [
+        "e",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "remerciement": {
+      "silent_indices": [
+        7
+      ],
+      "silent_letters": [
+        "e"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "remerciements": {
+      "silent_indices": [
+        7,
+        12
+      ],
+      "silent_letters": [
+        "e",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "dévouement": {
+      "silent_indices": [
+        5
+      ],
+      "silent_letters": [
+        "e"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "dévouements": {
+      "silent_indices": [
+        5,
+        10
+      ],
+      "silent_letters": [
+        "e",
+        "s"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    },
+    "gaiement": {
+      "silent_indices": [
+        3
+      ],
+      "silent_letters": [
+        "e"
+      ],
+      "category": "silent_vowel",
+      "status": "verified"
+    }
+  },
+  "contextual_rules": {
+    "est": {
+      "default_silent_indices": [
+        1,
+        2
+      ],
+      "protect_after": [
+        "l'",
+        "l’",
+        "d'",
+        "d’",
+        "nord-",
+        "sud-"
+      ],
+      "note": "Verb 'est' (/ɛ/) fades s and t; compass noun 'Est' (/ɛst/) is protected in Stage 1."
+    },
+    "vingt": {
+      "standalone_silent_indices": [
+        3,
+        4
+      ],
+      "plural_vingts_silent_indices": [
+        3,
+        4,
+        5
+      ],
+      "hyphenated_prefix_silent_indices": [
+        3
+      ],
+      "note": "'vingt' and 'vingts' fade g and t; 'vingt-' compounds (vingt-deux..vingt-neuf, vingt-et-un) fade only g and keep t pronounced."
+    }
+  },
+  "discrepancies": [
+    {
+      "word": "nombril",
+      "force_silent": [
+        6
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "nɔ̃bʁil"
+      ],
+      "note": "traditional silent l (ipa-dict lists /il/)"
+    },
+    {
+      "word": "nombrils",
+      "force_silent": [
+        6,
+        7
+      ],
+      "readapt_silent": [
+        7
+      ],
+      "ipa": [
+        "nɔ̃bʁil"
+      ],
+      "note": "traditional silent l, s (ipa-dict lists /il/)"
+    },
+    {
+      "word": "baril",
+      "force_silent": [
+        4
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "baʁil"
+      ],
+      "note": "traditional silent l (ipa-dict lists /il/)"
+    },
+    {
+      "word": "barils",
+      "force_silent": [
+        4,
+        5
+      ],
+      "readapt_silent": [
+        5
+      ],
+      "ipa": [
+        "baʁil"
+      ],
+      "note": "traditional silent l, s (ipa-dict lists /il/)"
+    },
+    {
+      "word": "chenil",
+      "force_silent": [
+        5
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "ʃənil"
+      ],
+      "note": "traditional silent l (ipa-dict lists /il/)"
+    },
+    {
+      "word": "chenils",
+      "force_silent": [
+        5,
+        6
+      ],
+      "readapt_silent": [
+        6
+      ],
+      "ipa": [
+        "ʃənil"
+      ],
+      "note": "traditional silent l, s (ipa-dict lists /il/)"
+    },
+    {
+      "word": "oignon",
+      "force_silent": [
+        1
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "ɔɲɔ̃"
+      ],
+      "note": "i silent (/ɔɲɔ̃/)"
+    },
+    {
+      "word": "oignons",
+      "force_silent": [
+        1,
+        6
+      ],
+      "readapt_silent": [
+        6
+      ],
+      "ipa": [
+        "ɔɲɔ̃"
+      ],
+      "note": "i and s silent (/ɔɲɔ̃/)"
+    },
+    {
+      "word": "paon",
+      "force_silent": [
+        1
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "pɑ̃"
+      ],
+      "note": "a silent (/pɑ̃/)"
+    },
+    {
+      "word": "paons",
+      "force_silent": [
+        1,
+        4
+      ],
+      "readapt_silent": [
+        4
+      ],
+      "ipa": [
+        "pɑ̃"
+      ],
+      "note": "a, s silent (/pɑ̃/)"
+    },
+    {
+      "word": "faon",
+      "force_silent": [
+        1
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "fɑ̃"
+      ],
+      "note": "a silent (/fɑ̃/)"
+    },
+    {
+      "word": "faons",
+      "force_silent": [
+        1,
+        4
+      ],
+      "readapt_silent": [
+        4
+      ],
+      "ipa": [
+        "fɑ̃"
+      ],
+      "note": "a, s silent (/fɑ̃/)"
+    },
+    {
+      "word": "taon",
+      "force_silent": [
+        1
+      ],
+      "readapt_silent": [],
+      "ipa": [
+        "tɑ̃"
+      ],
+      "note": "a silent (/tɑ̃/)"
+    },
+    {
+      "word": "taons",
+      "force_silent": [
+        1,
+        4
+      ],
+      "readapt_silent": [
+        4
+      ],
+      "ipa": [
+        "tɑ̃"
+      ],
+      "note": "a, s silent (/tɑ̃/)"
+    }
+  ],
+  "audited_exclusions": [
+    {
+      "word": "échecs",
+      "ipa": [
+        "eʃɛk"
+      ],
+      "readapt_silent": [
+        5
+      ],
+      "decision": "NOT in force_silent for 'c': in modern standard French (both ipa-dict /eʃɛk/ and readapt sil=[5]), 'c' is pronounced /k/ and only final 's' is silent (handled by general_silent)."
+    }
+  ],
+  "stats": {
+    "word_count": 106,
+    "stem_count": 10,
+    "discrepancy_count": 14
+  }
+}

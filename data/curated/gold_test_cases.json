@@ -1,0 +1,2656 @@
+{
+  "description": "Curated French gold evaluation suite using [c] bracket notation to mark exact expected silent characters.",
+  "notation": "Each character enclosed in square brackets [c] must be rendered as .silent; all other characters must remain un-faded.",
+  "words": [
+    {
+      "category": "silent_h",
+      "annotated": "[h]omm[e]",
+      "plain": "homme",
+      "silent_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "[h]eur[e]",
+      "plain": "heure",
+      "silent_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "[h]ôtel",
+      "plain": "hôtel",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "[h]iver",
+      "plain": "hiver",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "[h]istoir[e]",
+      "plain": "histoire",
+      "silent_indices": [
+        0,
+        7
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "ca[h]ie[r]",
+      "plain": "cahier",
+      "silent_indices": [
+        2,
+        5
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "de[h]or[s]",
+      "plain": "dehors",
+      "silent_indices": [
+        2,
+        5
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "bon[h]eur",
+      "plain": "bonheur",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "t[h]éâtr[e]",
+      "plain": "théâtre",
+      "silent_indices": [
+        1,
+        6
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "r[h]um[e]",
+      "plain": "rhume",
+      "silent_indices": [
+        1,
+        4
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "ryt[h]m[e]",
+      "plain": "rythme",
+      "silent_indices": [
+        3,
+        5
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "a[h]",
+      "plain": "ah",
+      "silent_indices": [
+        1
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "tra[h]ir",
+      "plain": "trahir",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "silent_h",
+      "annotated": "t[h]é",
+      "plain": "thé",
+      "silent_indices": [
+        1
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "cha[t]",
+      "plain": "chat",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "photo",
+      "plain": "photo",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "shampoin[g]",
+      "plain": "shampoing",
+      "silent_indices": [
+        8
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "montagn[e]",
+      "plain": "montagne",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "quatr[e]",
+      "plain": "quatre",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "guitar[e]",
+      "plain": "guitare",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "pigeon",
+      "plain": "pigeon",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "bateau",
+      "plain": "bateau",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "beau",
+      "plain": "beau",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "maison",
+      "plain": "maison",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "sœur",
+      "plain": "sœur",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "cœur",
+      "plain": "cœur",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "étoil[e]",
+      "plain": "étoile",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "neig[e]",
+      "plain": "neige",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "bouch[e]",
+      "plain": "bouche",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "chaud",
+      "plain": "chaud",
+      "silent_indices": []
+    },
+    {
+      "category": "digraphs",
+      "annotated": "phras[e]",
+      "plain": "phrase",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "maman",
+      "plain": "maman",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "chambr[e]",
+      "plain": "chambre",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "enfan[t]",
+      "plain": "enfant",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "tem[p][s]",
+      "plain": "temps",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "matin",
+      "plain": "matin",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "impossibl[e]",
+      "plain": "impossible",
+      "silent_indices": [
+        9
+      ]
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "bon",
+      "plain": "bon",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "nom",
+      "plain": "nom",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "un",
+      "plain": "un",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "parfum",
+      "plain": "parfum",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "loin",
+      "plain": "loin",
+      "silent_indices": []
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "pain",
+      "plain": "pain",
+      "silent_indices": []
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "bell[e]",
+      "plain": "belle",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "femm[e]",
+      "plain": "femme",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "donn[e]",
+      "plain": "donne",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "appeler",
+      "plain": "appeler",
+      "silent_indices": []
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "cett[e]",
+      "plain": "cette",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "terr[e]",
+      "plain": "terre",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "poisson",
+      "plain": "poisson",
+      "silent_indices": []
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "d'accord",
+      "plain": "d'accord",
+      "silent_indices": []
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "effe[t]",
+      "plain": "effet",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "abbé",
+      "plain": "abbé",
+      "silent_indices": []
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "cha[t]",
+      "plain": "chat",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "ra[t]",
+      "plain": "rat",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "gran[d]",
+      "plain": "grand",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "peti[t]",
+      "plain": "petit",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "froi[d]",
+      "plain": "froid",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "pa[s]",
+      "plain": "pas",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "dan[s]",
+      "plain": "dans",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "tro[p]",
+      "plain": "trop",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "beaucou[p]",
+      "plain": "beaucoup",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "lon[g]",
+      "plain": "long",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "san[g]",
+      "plain": "sang",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "voi[x]",
+      "plain": "voix",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "pai[x]",
+      "plain": "paix",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "ne[z]",
+      "plain": "nez",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "ri[z]",
+      "plain": "riz",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "cha[t][s]",
+      "plain": "chats",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "gran[d][s]",
+      "plain": "grands",
+      "silent_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "enfan[t][s]",
+      "plain": "enfants",
+      "silent_indices": [
+        5,
+        6
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "cham[p][s]",
+      "plain": "champs",
+      "silent_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "final_consonants",
+      "annotated": "por[t][s]",
+      "plain": "ports",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "parle[r]",
+      "plain": "parler",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "mange[r]",
+      "plain": "manger",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "alle[r]",
+      "plain": "aller",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "aime[r]",
+      "plain": "aimer",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "chante[r]",
+      "plain": "chanter",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "danse[r]",
+      "plain": "danser",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "premie[r]",
+      "plain": "premier",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "boulange[r]",
+      "plain": "boulanger",
+      "silent_indices": [
+        8
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "papie[r]",
+      "plain": "papier",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "ca[h]ie[r]",
+      "plain": "cahier",
+      "silent_indices": [
+        2,
+        5
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "dossie[r]",
+      "plain": "dossier",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "atelie[r]",
+      "plain": "atelier",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "dîne[r]",
+      "plain": "dîner",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "ca[h]ie[r][s]",
+      "plain": "cahiers",
+      "silent_indices": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "parle[z]",
+      "plain": "parlez",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "mange[z]",
+      "plain": "mangez",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "alle[z]",
+      "plain": "allez",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "asse[z]",
+      "plain": "assez",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "che[z]",
+      "plain": "chez",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "ave[z]",
+      "plain": "avez",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "regarde[z]",
+      "plain": "regardez",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "écoute[z]",
+      "plain": "écoutez",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "tabl[e]",
+      "plain": "table",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "femm[e]",
+      "plain": "femme",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "grand[e]",
+      "plain": "grande",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "anné[e]",
+      "plain": "année",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "vi[e]",
+      "plain": "vie",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "parl[e]",
+      "plain": "parle",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "tabl[e][s]",
+      "plain": "tables",
+      "silent_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "grand[e][s]",
+      "plain": "grandes",
+      "silent_indices": [
+        5,
+        6
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "anné[e][s]",
+      "plain": "années",
+      "silent_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "parl[e][s]",
+      "plain": "parles",
+      "silent_indices": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "je",
+      "plain": "je",
+      "silent_indices": []
+    },
+    {
+      "category": "final_e",
+      "annotated": "me",
+      "plain": "me",
+      "silent_indices": []
+    },
+    {
+      "category": "final_e",
+      "annotated": "le",
+      "plain": "le",
+      "silent_indices": []
+    },
+    {
+      "category": "final_e",
+      "annotated": "de",
+      "plain": "de",
+      "silent_indices": []
+    },
+    {
+      "category": "final_e",
+      "annotated": "que",
+      "plain": "que",
+      "silent_indices": []
+    },
+    {
+      "category": "final_e",
+      "annotated": "le[s]",
+      "plain": "les",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "de[s]",
+      "plain": "des",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "ce[s]",
+      "plain": "ces",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "parl[e][n][t]",
+      "plain": "parlent",
+      "silent_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "mang[e][n][t]",
+      "plain": "mangent",
+      "silent_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "aim[e][n][t]",
+      "plain": "aiment",
+      "silent_indices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "parlai[e][n][t]",
+      "plain": "parlaient",
+      "silent_indices": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "parlèr[e][n][t]",
+      "plain": "parlèrent",
+      "silent_indices": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "finir[e][n][t]",
+      "plain": "finirent",
+      "silent_indices": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "finiss[e][n][t]",
+      "plain": "finissent",
+      "silent_indices": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "voulur[e][n][t]",
+      "plain": "voulurent",
+      "silent_indices": [
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "soi[e][n][t]",
+      "plain": "soient",
+      "silent_indices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "voi[e][n][t]",
+      "plain": "voient",
+      "silent_indices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "croi[e][n][t]",
+      "plain": "croient",
+      "silent_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "vienn[e][n][t]",
+      "plain": "viennent",
+      "silent_indices": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "prenn[e][n][t]",
+      "plain": "prennent",
+      "silent_indices": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "dis[e][n][t]",
+      "plain": "disent",
+      "silent_indices": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "écriv[e][n][t]",
+      "plain": "écrivent",
+      "silent_indices": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "fass[e][n][t]",
+      "plain": "fassent",
+      "silent_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "puiss[e][n][t]",
+      "plain": "puissent",
+      "silent_indices": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "dorm[e][n][t]",
+      "plain": "dorment",
+      "silent_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "momen[t]",
+      "plain": "moment",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "souven[t]",
+      "plain": "souvent",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "vraimen[t]",
+      "plain": "vraiment",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "agen[t]",
+      "plain": "agent",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "argen[t]",
+      "plain": "argent",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "accen[t]",
+      "plain": "accent",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "serpen[t]",
+      "plain": "serpent",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "ven[t]",
+      "plain": "vent",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "len[t]",
+      "plain": "lent",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "talen[t]",
+      "plain": "talent",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "clien[t]",
+      "plain": "client",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "excellen[t]",
+      "plain": "excellent",
+      "silent_indices": [
+        8
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "fréquen[t]",
+      "plain": "fréquent",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "absen[t]",
+      "plain": "absent",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "présiden[t]",
+      "plain": "président",
+      "silent_indices": [
+        8
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "conten[t]",
+      "plain": "content",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "paren[t]",
+      "plain": "parent",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "couven[t]",
+      "plain": "couvent",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "violen[t]",
+      "plain": "violent",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "résiden[t]",
+      "plain": "résident",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "se[p]t",
+      "plain": "sept",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "com[p]t[e]",
+      "plain": "compte",
+      "silent_indices": [
+        3,
+        5
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "com[p]te[r]",
+      "plain": "compter",
+      "silent_indices": [
+        3,
+        6
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "ba[p]têm[e]",
+      "plain": "baptême",
+      "silent_indices": [
+        2,
+        6
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "scul[p]te[r]",
+      "plain": "sculpter",
+      "silent_indices": [
+        4,
+        7
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "tem[p][s]",
+      "plain": "temps",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "printem[p][s]",
+      "plain": "printemps",
+      "silent_indices": [
+        7,
+        8
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "lon[g]tem[p][s]",
+      "plain": "longtemps",
+      "silent_indices": [
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "cor[p][s]",
+      "plain": "corps",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "auto[m]n[e]",
+      "plain": "automne",
+      "silent_indices": [
+        4,
+        6
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "conda[m]ne[r]",
+      "plain": "condamner",
+      "silent_indices": [
+        5,
+        8
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "doi[g][t]",
+      "plain": "doigt",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "vin[g][t]",
+      "plain": "vingt",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "blan[c]",
+      "plain": "blanc",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "taba[c]",
+      "plain": "tabac",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "estoma[c]",
+      "plain": "estomac",
+      "silent_indices": [
+        6
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "por[c]",
+      "plain": "porc",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "respe[c][t]",
+      "plain": "respect",
+      "silent_indices": [
+        5,
+        6
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "instin[c][t]",
+      "plain": "instinct",
+      "silent_indices": [
+        6,
+        7
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "cle[f]",
+      "plain": "clef",
+      "silent_indices": [
+        3
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "œu[f][s]",
+      "plain": "œufs",
+      "silent_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "bœu[f][s]",
+      "plain": "bœufs",
+      "silent_indices": [
+        3,
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "outi[l]",
+      "plain": "outil",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "fusi[l]",
+      "plain": "fusil",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "genti[l]",
+      "plain": "gentil",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "plom[b]",
+      "plain": "plomb",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "monsieu[r]",
+      "plain": "monsieur",
+      "silent_indices": [
+        7
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "messieu[r][s]",
+      "plain": "messieurs",
+      "silent_indices": [
+        7,
+        8
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "ga[r][s]",
+      "plain": "gars",
+      "silent_indices": [
+        2,
+        3
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "o[i]gnon",
+      "plain": "oignon",
+      "silent_indices": [
+        1
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "[a]oût",
+      "plain": "août",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "p[a]on",
+      "plain": "paon",
+      "silent_indices": [
+        1
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "pai[e]men[t]",
+      "plain": "paiement",
+      "silent_indices": [
+        3,
+        7
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "remerci[e]men[t]",
+      "plain": "remerciement",
+      "silent_indices": [
+        7,
+        11
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "dévou[e]men[t]",
+      "plain": "dévouement",
+      "silent_indices": [
+        5,
+        9
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "gai[e]men[t]",
+      "plain": "gaiement",
+      "silent_indices": [
+        3,
+        7
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "s[a]ou[l]",
+      "plain": "saoul",
+      "silent_indices": [
+        1,
+        4
+      ]
+    },
+    {
+      "category": "exceptions",
+      "annotated": "fi[l]s",
+      "plain": "fils",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "exceptions",
+      "annotated": "ours",
+      "plain": "ours",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "bus",
+      "plain": "bus",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "virus",
+      "plain": "virus",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "tennis",
+      "plain": "tennis",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "maïs",
+      "plain": "maïs",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "oasis",
+      "plain": "oasis",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "mars",
+      "plain": "mars",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "sens",
+      "plain": "sens",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "mœurs",
+      "plain": "mœurs",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "plus",
+      "plain": "plus",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "tous",
+      "plain": "tous",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "os",
+      "plain": "os",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "[h]uit",
+      "plain": "huit",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "exceptions",
+      "annotated": "but",
+      "plain": "but",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "net",
+      "plain": "net",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "sud",
+      "plain": "sud",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "index",
+      "plain": "index",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "gaz",
+      "plain": "gaz",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "stop",
+      "plain": "stop",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "blog",
+      "plain": "blog",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "mer",
+      "plain": "mer",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "fer",
+      "plain": "fer",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "[h]iver",
+      "plain": "hiver",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "exceptions",
+      "annotated": "laser",
+      "plain": "laser",
+      "silent_indices": []
+    },
+    {
+      "category": "exceptions",
+      "annotated": "parking",
+      "plain": "parking",
+      "silent_indices": []
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "[h]éro[s]",
+      "plain": "héros",
+      "silent_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "[h]arico[t]",
+      "plain": "haricot",
+      "silent_indices": [
+        0,
+        6
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "[h]au[t]",
+      "plain": "haut",
+      "silent_indices": [
+        0,
+        3
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "[h]ibou",
+      "plain": "hibou",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "[h]ach[e]",
+      "plain": "hache",
+      "silent_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "[h]amster",
+      "plain": "hamster",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "[H]OMM[E]",
+      "plain": "HOMME",
+      "silent_indices": [
+        0,
+        4
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "PARL[E][N][T]",
+      "plain": "PARLENT",
+      "silent_indices": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "SE[P]T",
+      "plain": "SEPT",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "FI[L]S",
+      "plain": "FILS",
+      "silent_indices": [
+        2
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "MARS",
+      "plain": "MARS",
+      "silent_indices": []
+    },
+    {
+      "category": "uppercase",
+      "annotated": "BLAN[C]",
+      "plain": "BLANC",
+      "silent_indices": [
+        4
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "Mange[r]",
+      "plain": "Manger",
+      "silent_indices": [
+        5
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "[H]ôtel",
+      "plain": "Hôtel",
+      "silent_indices": [
+        0
+      ]
+    },
+    {
+      "category": "contextual_est",
+      "annotated": "e[s][t]",
+      "plain": "est",
+      "silent_indices": [
+        1,
+        2
+      ]
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "six",
+      "plain": "six",
+      "silent_indices": []
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "dix",
+      "plain": "dix",
+      "silent_indices": []
+    }
+  ],
+  "sentences": [
+    {
+      "category": "liaisons",
+      "annotated": "Les [h]omm[e][s] parl[e][n][t] aux ami[s].",
+      "plain": "Les hommes parlent aux amis.",
+      "silent_indices": [
+        4,
+        8,
+        9,
+        15,
+        16,
+        17,
+        26
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Le[s] [h]éro[s] arriv[e][n][t] ensembl[e].",
+      "plain": "Les héros arrivent ensemble.",
+      "silent_indices": [
+        2,
+        4,
+        8,
+        15,
+        16,
+        17,
+        26
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Des enfan[t][s] [h]eureu[x] jou[e][n][t] dan[s] le jardin.",
+      "plain": "Des enfants heureux jouent dans le jardin.",
+      "silent_indices": [
+        9,
+        10,
+        12,
+        18,
+        23,
+        24,
+        25,
+        30
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Nous avon[s] deux [h]eur[e][s] pour mange[r].",
+      "plain": "Nous avons deux heures pour manger.",
+      "silent_indices": [
+        9,
+        16,
+        20,
+        21,
+        33
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Vous êt[e][s] très aimabl[e] avec eu[x].",
+      "plain": "Vous êtes très aimable avec eux.",
+      "silent_indices": [
+        7,
+        8,
+        21,
+        30
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Il e[s]t ici depui[s] un an.",
+      "plain": "Il est ici depuis un an.",
+      "silent_indices": [
+        4,
+        16
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Un petit enfan[t] e[t] un grand [h]omm[e].",
+      "plain": "Un petit enfant et un grand homme.",
+      "silent_indices": [
+        14,
+        17,
+        28,
+        32
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Trois [h]ôtel[s] e[t] un beau jardin.",
+      "plain": "Trois hôtels et un beau jardin.",
+      "silent_indices": [
+        6,
+        11,
+        14
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Chez ell[e], on mang[e] bien.",
+      "plain": "Chez elle, on mange bien.",
+      "silent_indices": [
+        8,
+        18
+      ]
+    },
+    {
+      "category": "liaisons",
+      "annotated": "Ils ont un grand appartemen[t].",
+      "plain": "Ils ont un grand appartement.",
+      "silent_indices": [
+        27
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "Le[s] [h]éro[s] e[t] le[s] [h]arico[t][s] son[t] sur la tabl[e].",
+      "plain": "Les héros et les haricots sont sur la table.",
+      "silent_indices": [
+        2,
+        4,
+        8,
+        11,
+        15,
+        17,
+        23,
+        24,
+        29,
+        42
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "De[s] [h]ibou[x] dorm[e][n][t] dan[s] le[s] [h]aut[s] arbr[e][s].",
+      "plain": "Des hiboux dorment dans les hauts arbres.",
+      "silent_indices": [
+        2,
+        4,
+        9,
+        15,
+        16,
+        17,
+        22,
+        26,
+        28,
+        32,
+        38,
+        39
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "Le[s] [h]all[s] son[t] trè[s] gran[d][s].",
+      "plain": "Les halls sont très grands.",
+      "silent_indices": [
+        2,
+        4,
+        8,
+        13,
+        18,
+        24,
+        25
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "Il a de[s] [h]omard[s] frai[s] au marché.",
+      "plain": "Il a des homards frais au marché.",
+      "silent_indices": [
+        7,
+        9,
+        15,
+        21
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "Le[s] [h]utt[e][s] son[t] dan[s] la forê[t].",
+      "plain": "Les huttes sont dans la forêt.",
+      "silent_indices": [
+        2,
+        4,
+        8,
+        9,
+        14,
+        19,
+        28
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "Le[s] onz[e] joueur[s] entr[e][n][t] sur le terrain.",
+      "plain": "Les onze joueurs entrent sur le terrain.",
+      "silent_indices": [
+        2,
+        7,
+        15,
+        21,
+        22,
+        23
+      ]
+    },
+    {
+      "category": "h_aspire",
+      "annotated": "Un peti[t] yaourt e[t] un[e] [h]ach[e].",
+      "plain": "Un petit yaourt et une hache.",
+      "silent_indices": [
+        7,
+        17,
+        21,
+        23,
+        27
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "Il[s] parlai[e][n][t] e[t] ri[e][n][t] for[t].",
+      "plain": "Ils parlaient et rient fort.",
+      "silent_indices": [
+        2,
+        10,
+        11,
+        12,
+        15,
+        19,
+        20,
+        21,
+        26
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "Ell[e][s] finiss[e][n][t] leur travail.",
+      "plain": "Elles finissent leur travail.",
+      "silent_indices": [
+        3,
+        4,
+        12,
+        13,
+        14
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "Les écolie[r][s] écriv[e][n][t] e[t] lis[e][n][t].",
+      "plain": "Les écoliers écrivent et lisent.",
+      "silent_indices": [
+        10,
+        11,
+        18,
+        19,
+        20,
+        23,
+        28,
+        29,
+        30
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "Mes ami[s] vienn[e][n][t] à la maison.",
+      "plain": "Mes amis viennent à la maison.",
+      "silent_indices": [
+        7,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "Les oiseau[x] chant[e][n][t] le matin.",
+      "plain": "Les oiseaux chantent le matin.",
+      "silent_indices": [
+        10,
+        17,
+        18,
+        19
+      ]
+    },
+    {
+      "category": "ent_verbs",
+      "annotated": "Ell[e][s] voulur[e][n][t] partir tô[t].",
+      "plain": "Elles voulurent partir tôt.",
+      "silent_indices": [
+        3,
+        4,
+        12,
+        13,
+        14,
+        25
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "Le présiden[t] parl[e] aux élu[s].",
+      "plain": "Le président parle aux élus.",
+      "silent_indices": [
+        11,
+        17,
+        26
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "Il[s] présid[e][n][t] la réunion.",
+      "plain": "Ils président la réunion.",
+      "silent_indices": [
+        2,
+        10,
+        11,
+        12
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "Ell[e][s] cont[e][n][t] l’[h]istoir[e].",
+      "plain": "Elles content l’histoire.",
+      "silent_indices": [
+        3,
+        4,
+        10,
+        11,
+        12,
+        16,
+        23
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "Je sui[s] conten[t] de te voir.",
+      "plain": "Je suis content de te voir.",
+      "silent_indices": [
+        6,
+        14
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "Un excellen[t] repa[s] au restauran[t].",
+      "plain": "Un excellent repas au restaurant.",
+      "silent_indices": [
+        11,
+        17,
+        31
+      ]
+    },
+    {
+      "category": "ent_homographs",
+      "annotated": "Ell[e]s excell[e][n][t] en musiqu[e].",
+      "plain": "Elles excellent en musique.",
+      "silent_indices": [
+        3,
+        12,
+        13,
+        14,
+        25
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "Il vien[t] souven[t] pour un momen[t].",
+      "plain": "Il vient souvent pour un moment.",
+      "silent_indices": [
+        7,
+        15,
+        30
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "Le ven[t] souffl[e] vraimen[t] for[t].",
+      "plain": "Le vent souffle vraiment fort.",
+      "silent_indices": [
+        6,
+        14,
+        23,
+        28
+      ]
+    },
+    {
+      "category": "ent_nouns_adverbs",
+      "annotated": "Le serpen[t] e[s][t] trè[s] len[t].",
+      "plain": "Le serpent est très lent.",
+      "silent_indices": [
+        9,
+        12,
+        13,
+        18,
+        23
+      ]
+    },
+    {
+      "category": "contextual_est",
+      "annotated": "Il e[s]t un [h]omm[e] bon.",
+      "plain": "Il est un homme bon.",
+      "silent_indices": [
+        4,
+        10,
+        14
+      ]
+    },
+    {
+      "category": "contextual_est",
+      "annotated": "Le soleil se lèv[e] à l’est.",
+      "plain": "Le soleil se lève à l’est.",
+      "silent_indices": [
+        16
+      ]
+    },
+    {
+      "category": "contextual_est",
+      "annotated": "Il e[s][t] parti ver[s] le nord-est.",
+      "plain": "Il est parti vers le nord-est.",
+      "silent_indices": [
+        4,
+        5,
+        16
+      ]
+    },
+    {
+      "category": "contextual_est",
+      "annotated": "La mer e[s][t] au sud-est.",
+      "plain": "La mer est au sud-est.",
+      "silent_indices": [
+        8,
+        9
+      ]
+    },
+    {
+      "category": "contextual_est",
+      "annotated": "C’e[s][t] un[e] bell[e] journé[e].",
+      "plain": "C’est une belle journée.",
+      "silent_indices": [
+        3,
+        4,
+        8,
+        14,
+        22
+      ]
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "J’en ai six.",
+      "plain": "J’en ai six.",
+      "silent_indices": []
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "Six ami[s] arriv[e][n][t] ici.",
+      "plain": "Six amis arrivent ici.",
+      "silent_indices": [
+        7,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "Si[x] cha[t][s] dorm[e][n][t] là.",
+      "plain": "Six chats dorment là.",
+      "silent_indices": [
+        2,
+        7,
+        8,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "Dix [h]omm[e][s] attend[e][n][t] de[h]or[s].",
+      "plain": "Dix hommes attendent dehors.",
+      "silent_indices": [
+        4,
+        8,
+        9,
+        17,
+        18,
+        19,
+        23,
+        26
+      ]
+    },
+    {
+      "category": "contextual_six_dix",
+      "annotated": "Di[x] livr[e][s] son[t] sur la tabl[e].",
+      "plain": "Dix livres sont sur la table.",
+      "silent_indices": [
+        2,
+        8,
+        9,
+        14,
+        27
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "Se[p]t [h]eur[e][s] du matin au printem[p][s].",
+      "plain": "Sept heures du matin au printemps.",
+      "silent_indices": [
+        2,
+        5,
+        9,
+        10,
+        31,
+        32
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "Il com[p]t[e] se[s] doi[g][t][s] en auto[m]n[e].",
+      "plain": "Il compte ses doigts en automne.",
+      "silent_indices": [
+        6,
+        8,
+        12,
+        17,
+        18,
+        19,
+        28,
+        30
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "J’ai mangé deu[x] œu[f][s] au moi[s] d’[a]oût.",
+      "plain": "J’ai mangé deux œufs au mois d’août.",
+      "silent_indices": [
+        14,
+        18,
+        19,
+        27,
+        31
+      ]
+    },
+    {
+      "category": "internal_silent",
+      "annotated": "Monsieu[r] port[e] un manteau blan[c].",
+      "plain": "Monsieur porte un manteau blanc.",
+      "silent_indices": [
+        7,
+        13,
+        30
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "LES [H]OMM[E][S] PARL[E][N][T] BIEN.",
+      "plain": "LES HOMMES PARLENT BIEN.",
+      "silent_indices": [
+        4,
+        8,
+        9,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "LE[S] [H]ÉRO[S] E[T] LE[S] [H]ARICO[T][S].",
+      "plain": "LES HÉROS ET LES HARICOTS.",
+      "silent_indices": [
+        2,
+        4,
+        8,
+        11,
+        15,
+        17,
+        23,
+        24
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "IL E[S][T] SE[P]T [H]EUR[E][S].",
+      "plain": "IL EST SEPT HEURES.",
+      "silent_indices": [
+        4,
+        5,
+        9,
+        12,
+        16,
+        17
+      ]
+    },
+    {
+      "category": "uppercase",
+      "annotated": "UN GRAN[D] CHÂTEAU BLAN[C].",
+      "plain": "UN GRAND CHÂTEAU BLANC.",
+      "silent_indices": [
+        7,
+        21
+      ]
+    },
+    {
+      "category": "punctuation_elision",
+      "annotated": "L’[h]omm[e] d’[h]ier e[s][t] venu.",
+      "plain": "L’homme d’hier est venu.",
+      "silent_indices": [
+        2,
+        6,
+        10,
+        16,
+        17
+      ]
+    },
+    {
+      "category": "punctuation_elision",
+      "annotated": "« Bonjour, monsieu[r] ! » dit-ell[e].",
+      "plain": "« Bonjour, monsieur ! » dit-elle.",
+      "silent_indices": [
+        18,
+        31
+      ]
+    },
+    {
+      "category": "punctuation_elision",
+      "annotated": "Qu’e[s][t]-c[e] qu’il[s] dis[e][n][t] ?",
+      "plain": "Qu’est-ce qu’ils disent ?",
+      "silent_indices": [
+        4,
+        5,
+        8,
+        15,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "category": "punctuation_elision",
+      "annotated": "N’e[s][t]-c[e] pa[s] trè[s] joli ?",
+      "plain": "N’est-ce pas très joli ?",
+      "silent_indices": [
+        3,
+        4,
+        7,
+        11,
+        16
+      ]
+    },
+    {
+      "category": "punctuation_elision",
+      "annotated": "C’e[s][t] l’[h]iver, il fai[t] froi[d].",
+      "plain": "C’est l’hiver, il fait froid.",
+      "silent_indices": [
+        3,
+        4,
+        8,
+        21,
+        27
+      ]
+    },
+    {
+      "category": "punctuation_elision",
+      "annotated": "Vin[g]t-e[t]-un livr[e][s] e[t] vin[g][t] stylo[s].",
+      "plain": "Vingt-et-un livres et vingt stylos.",
+      "silent_indices": [
+        3,
+        7,
+        16,
+        17,
+        20,
+        25,
+        26,
+        33
+      ]
+    },
+    {
+      "category": "exceptions",
+      "annotated": "Mon fi[l]s jou[e] au tennis avec un ours.",
+      "plain": "Mon fils joue au tennis avec un ours.",
+      "silent_indices": [
+        6,
+        12
+      ]
+    },
+    {
+      "category": "final_e",
+      "annotated": "Je te le di[s], le[s] tabl[e][s] son[t] grand[e][s].",
+      "plain": "Je te le dis, les tables sont grandes.",
+      "silent_indices": [
+        11,
+        16,
+        22,
+        23,
+        28,
+        35,
+        36
+      ]
+    },
+    {
+      "category": "er_verbs",
+      "annotated": "Alle[z] mange[r] che[z] le boulange[r], premie[r] à droit[e].",
+      "plain": "Allez manger chez le boulanger, premier à droite.",
+      "silent_indices": [
+        4,
+        11,
+        16,
+        29,
+        38,
+        47
+      ]
+    },
+    {
+      "category": "nasal_vowels",
+      "annotated": "Un enfan[t] mang[e] un bon pain chau[d].",
+      "plain": "Un enfant mange un bon pain chaud.",
+      "silent_indices": [
+        8,
+        14,
+        32
+      ]
+    },
+    {
+      "category": "digraphs",
+      "annotated": "Le cha[t] regard[e] la lun[e] par la fenêtr[e].",
+      "plain": "Le chat regarde la lune par la fenêtre.",
+      "silent_indices": [
+        6,
+        14,
+        22,
+        37
+      ]
+    },
+    {
+      "category": "double_consonants",
+      "annotated": "Cett[e] bell[e] femm[e] donn[e] un livr[e].",
+      "plain": "Cette belle femme donne un livre.",
+      "silent_indices": [
+        4,
+        10,
+        16,
+        22,
+        31
+      ]
+    },
+    {
+      "category": "ez_verbs",
+      "annotated": "Parle[z] e[t] écoute[z] avec moi.",
+      "plain": "Parlez et écoutez avec moi.",
+      "silent_indices": [
+        5,
+        8,
+        16
+      ]
+    }
+  ],
+  "stats": {
+    "word_count": 231,
+    "sentence_count": 63,
+    "categories": [
+      "contextual_est",
+      "contextual_six_dix",
+      "digraphs",
+      "double_consonants",
+      "ent_homographs",
+      "ent_nouns_adverbs",
+      "ent_verbs",
+      "er_verbs",
+      "exceptions",
+      "ez_verbs",
+      "final_consonants",
+      "final_e",
+      "h_aspire",
+      "internal_silent",
+      "liaisons",
+      "nasal_vowels",
+      "punctuation_elision",
+      "silent_h",
+      "uppercase"
+    ],
+    "words_per_category": {
+      "contextual_est": 1,
+      "contextual_six_dix": 2,
+      "digraphs": 17,
+      "double_consonants": 10,
+      "ent_homographs": 6,
+      "ent_nouns_adverbs": 14,
+      "ent_verbs": 18,
+      "er_verbs": 14,
+      "exceptions": 26,
+      "ez_verbs": 8,
+      "final_consonants": 20,
+      "final_e": 18,
+      "h_aspire": 6,
+      "internal_silent": 37,
+      "nasal_vowels": 12,
+      "silent_h": 14,
+      "uppercase": 8
+    },
+    "sentences_per_category": {
+      "contextual_est": 5,
+      "contextual_six_dix": 5,
+      "digraphs": 1,
+      "double_consonants": 1,
+      "ent_homographs": 6,
+      "ent_nouns_adverbs": 3,
+      "ent_verbs": 6,
+      "er_verbs": 1,
+      "exceptions": 1,
+      "ez_verbs": 1,
+      "final_e": 1,
+      "h_aspire": 7,
+      "internal_silent": 4,
+      "liaisons": 10,
+      "nasal_vowels": 1,
+      "punctuation_elision": 6,
+      "uppercase": 4
+    }
+  }
+}

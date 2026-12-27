@@ -1,0 +1,179 @@
+{
+  "description": "Verified French liaison trigger words grouped by final consonant. Restored from .silent to base before vowel/h-muet words, excluding h_aspire and non_liaison_vowel_words.",
+  "triggers": {
+    "s": [
+      "anciens",
+      "as",
+      "autres",
+      "avons",
+      "bons",
+      "certains",
+      "ces",
+      "dans",
+      "derniers",
+      "des",
+      "dès",
+      "elles",
+      "es",
+      "grands",
+      "gros",
+      "ils",
+      "jolis",
+      "les",
+      "leurs",
+      "longs",
+      "mais",
+      "mauvais",
+      "mes",
+      "moins",
+      "nos",
+      "nous",
+      "pas",
+      "petits",
+      "plus",
+      "plusieurs",
+      "premiers",
+      "quelles",
+      "quelques",
+      "quels",
+      "sans",
+      "ses",
+      "sommes",
+      "sous",
+      "suis",
+      "tes",
+      "tous",
+      "trois",
+      "très",
+      "vos",
+      "vous",
+      "vrais",
+      "êtes"
+    ],
+    "x": [
+      "aux",
+      "beaux",
+      "ceux",
+      "deux",
+      "dix",
+      "eux",
+      "faux",
+      "heureux",
+      "mieux",
+      "nombreux",
+      "nouveaux",
+      "six",
+      "vieux"
+    ],
+    "z": [
+      "aimez",
+      "allez",
+      "assez",
+      "avez",
+      "chez",
+      "devez",
+      "donnez",
+      "lisez",
+      "mangez",
+      "mettez",
+      "parlez",
+      "pensez",
+      "pouvez",
+      "prenez",
+      "savez",
+      "trouvez",
+      "venez",
+      "voulez",
+      "voyez",
+      "écrivez"
+    ],
+    "t": [
+      "ait",
+      "avant",
+      "c'est",
+      "cent",
+      "comment",
+      "devant",
+      "doit",
+      "dont",
+      "est",
+      "fait",
+      "faut",
+      "n'est",
+      "ont",
+      "pendant",
+      "petit",
+      "peut",
+      "qu'est",
+      "saint",
+      "sait",
+      "soit",
+      "sont",
+      "souvent",
+      "surtout",
+      "tout",
+      "vaut",
+      "veut",
+      "vingt",
+      "vraiment",
+      "étaient",
+      "était"
+    ],
+    "d": [
+      "grand",
+      "profond",
+      "quand",
+      "second"
+    ],
+    "p": [
+      "beaucoup",
+      "trop"
+    ]
+  },
+  "forbidden_words": [
+    "et"
+  ],
+  "contextual_words": {
+    "six": {
+      "before_consonant": "/si/ (fade x)",
+      "before_vowel_or_h_muet": "/siz/ (keep x — liaison)",
+      "standalone_or_before_punct": "/sis/ (keep x)",
+      "note": "Keep 'x' pronounced standalone/before punctuation and in liaison before vowels/h muet; fade 'x' before consonant-initial words (and h aspiré)."
+    },
+    "dix": {
+      "before_consonant": "/di/ (fade x)",
+      "before_vowel_or_h_muet": "/diz/ (keep x — liaison)",
+      "standalone_or_before_punct": "/dis/ (keep x)",
+      "note": "Keep 'x' pronounced standalone/before punctuation and in liaison before vowels/h muet; fade 'x' before consonant-initial words (and h aspiré)."
+    },
+    "quand": {
+      "liaison_before": [
+        "il",
+        "ils",
+        "elle",
+        "elles",
+        "on",
+        "un",
+        "une",
+        "en"
+      ],
+      "note": "Obligatory liaison of final 'd' pronounced /t/ before il/elle/on/etc."
+    }
+  },
+  "boundary_spaces": [
+    " ",
+    " ",
+    " "
+  ],
+  "stats": {
+    "total_triggers": 116,
+    "per_consonant": {
+      "s": 47,
+      "x": 13,
+      "z": 20,
+      "t": 30,
+      "d": 4,
+      "p": 2
+    }
+  }
+}

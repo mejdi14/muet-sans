@@ -1,0 +1,934 @@
+{
+  "description": "High-value French words whose final letter (or monosyllabic e/es) is pronounced or genuinely ambiguous and must be protected from fading.",
+  "safe_suffixes": {
+    "-ex": {
+      "letter": "x",
+      "exceptions": [],
+      "ipa_total": 17,
+      "ipa_pronounced": 17,
+      "precision_pct": 100.0
+    },
+    "-ox": {
+      "letter": "x",
+      "exceptions": [],
+      "ipa_total": 5,
+      "ipa_pronounced": 5,
+      "precision_pct": 100.0
+    },
+    "-ax": {
+      "letter": "x",
+      "exceptions": [],
+      "ipa_total": 8,
+      "ipa_pronounced": 8,
+      "precision_pct": 100.0
+    },
+    "-yx": {
+      "letter": "x",
+      "exceptions": [],
+      "ipa_total": 3,
+      "ipa_pronounced": 3,
+      "precision_pct": 100.0
+    },
+    "-ynx": {
+      "letter": "x",
+      "exceptions": [],
+      "ipa_total": 3,
+      "ipa_pronounced": 3,
+      "precision_pct": 100.0
+    },
+    "-ing": {
+      "letter": "g",
+      "exceptions": [
+        "coing",
+        "contreseing",
+        "oing",
+        "parpaing",
+        "poing",
+        "schampooing",
+        "seing",
+        "shampoing",
+        "shampooing"
+      ],
+      "ipa_total": 77,
+      "ipa_pronounced": 71,
+      "precision_pct": 92.21
+    }
+  },
+  "words": {
+    "s": [
+      "albatros",
+      "albinos",
+      "alias",
+      "angélus",
+      "anis",
+      "anus",
+      "argus",
+      "as",
+      "atlas",
+      "autobus",
+      "biceps",
+      "bis",
+      "blocus",
+      "bonus",
+      "boss",
+      "bus",
+      "business",
+      "cactus",
+      "campus",
+      "cassis",
+      "chips",
+      "chorus",
+      "consensus",
+      "corpus",
+      "cosinus",
+      "cosmos",
+      "crocus",
+      "cross",
+      "crésus",
+      "cursus",
+      "express",
+      "fils",
+      "forceps",
+      "gratis",
+      "gratos",
+      "hermès",
+      "hiatus",
+      "humus",
+      "hélas",
+      "ibis",
+      "iris",
+      "jadis",
+      "lapis",
+      "laps",
+      "lapsus",
+      "lis",
+      "lotus",
+      "madras",
+      "malus",
+      "mars",
+      "maïs",
+      "mess",
+      "minibus",
+      "minus",
+      "miss",
+      "motus",
+      "mucus",
+      "mérinos",
+      "métis",
+      "mœurs",
+      "oasis",
+      "omnibus",
+      "opus",
+      "os",
+      "ours",
+      "papyrus",
+      "pathos",
+      "pelvis",
+      "phallus",
+      "plexus",
+      "plus",
+      "processus",
+      "pubis",
+      "pénis",
+      "radius",
+      "rhinocéros",
+      "rhésus",
+      "rictus",
+      "rébus",
+      "sas",
+      "sens",
+      "sinus",
+      "stratus",
+      "stress",
+      "sus",
+      "tennis",
+      "thermos",
+      "tonus",
+      "tournevis",
+      "tous",
+      "triceps",
+      "typhus",
+      "tétanos",
+      "us",
+      "utérus",
+      "virus",
+      "vis",
+      "vénus",
+      "xérès",
+      "éros"
+    ],
+    "t": [
+      "abject",
+      "abrupt",
+      "affect",
+      "alcootest",
+      "antitrust",
+      "août",
+      "artefact",
+      "azimut",
+      "basket",
+      "bit",
+      "boycott",
+      "brut",
+      "but",
+      "cet",
+      "chut",
+      "cobalt",
+      "cockpit",
+      "compact",
+      "concept",
+      "contact",
+      "copyright",
+      "correct",
+      "cricket",
+      "diktat",
+      "direct",
+      "discount",
+      "district",
+      "dot",
+      "déficit",
+      "exact",
+      "exit",
+      "fat",
+      "flirt",
+      "foot",
+      "fret",
+      "gadget",
+      "granit",
+      "hit",
+      "hot",
+      "huit",
+      "impact",
+      "incorrect",
+      "indirect",
+      "inexact",
+      "infect",
+      "intact",
+      "jet",
+      "kart",
+      "kit",
+      "kraft",
+      "lest",
+      "lift",
+      "light",
+      "loft",
+      "mat",
+      "net",
+      "offset",
+      "ouest",
+      "out",
+      "pat",
+      "pet",
+      "prurit",
+      "racket",
+      "raft",
+      "rut",
+      "scout",
+      "script",
+      "sept",
+      "set",
+      "shirt",
+      "shoot",
+      "short",
+      "smart",
+      "soft",
+      "spot",
+      "sprint",
+      "squat",
+      "strict",
+      "tact",
+      "test",
+      "tilt",
+      "toast",
+      "tract",
+      "transit",
+      "trust",
+      "twist",
+      "verdict",
+      "volt",
+      "watt",
+      "yacht",
+      "yaourt",
+      "zut"
+    ],
+    "d": [
+      "baroud",
+      "bled",
+      "caïd",
+      "djihad",
+      "fjord",
+      "hard",
+      "land",
+      "lord",
+      "oued",
+      "raid",
+      "skinhead",
+      "speed",
+      "stand",
+      "sud",
+      "week-end"
+    ],
+    "x": [
+      "dix",
+      "index",
+      "phénix",
+      "six",
+      "sphinx"
+    ],
+    "z": [
+      "blitz",
+      "buzz",
+      "ersatz",
+      "fez",
+      "gaz",
+      "hertz",
+      "jazz",
+      "kilohertz",
+      "merguez",
+      "mégahertz",
+      "quartz",
+      "quiz",
+      "suez"
+    ],
+    "p": [
+      "bip",
+      "cap",
+      "cep",
+      "chip",
+      "clap",
+      "clip",
+      "flop",
+      "gap",
+      "grip",
+      "handicap",
+      "hip",
+      "hop",
+      "jeep",
+      "ketchup",
+      "lap",
+      "lip",
+      "loop",
+      "lump",
+      "map",
+      "nap",
+      "pep",
+      "pop",
+      "rap",
+      "scalp",
+      "scoop",
+      "skip",
+      "slip",
+      "snap",
+      "soap",
+      "soup",
+      "step",
+      "stop",
+      "strip",
+      "swap",
+      "tap",
+      "tip",
+      "top",
+      "trap",
+      "trip",
+      "vamp",
+      "vip",
+      "wrap",
+      "zip"
+    ],
+    "g": [
+      "bang",
+      "blog",
+      "bug",
+      "erg",
+      "gag",
+      "gang",
+      "gong",
+      "goulag",
+      "grog",
+      "iceberg",
+      "mug",
+      "rug",
+      "smog",
+      "tag",
+      "tong",
+      "zig",
+      "zigzag"
+    ],
+    "er": [
+      "amer",
+      "boomer",
+      "boxer",
+      "bulldozer",
+      "bunker",
+      "cancer",
+      "charter",
+      "cher",
+      "cocker",
+      "computer",
+      "container",
+      "corner",
+      "cuiller",
+      "cutter",
+      "cyber",
+      "dealer",
+      "designer",
+      "docker",
+      "driver",
+      "enfer",
+      "feeder",
+      "fer",
+      "fier",
+      "flipper",
+      "freezer",
+      "gangster",
+      "geyser",
+      "hamster",
+      "hier",
+      "hiver",
+      "hyper",
+      "inter",
+      "joker",
+      "laser",
+      "leader",
+      "loader",
+      "manager",
+      "master",
+      "mer",
+      "mixer",
+      "outsider",
+      "pater",
+      "pointer",
+      "poker",
+      "polyester",
+      "porter",
+      "poster",
+      "quaker",
+      "raider",
+      "reporter",
+      "revolver",
+      "rocker",
+      "scanner",
+      "scooter",
+      "setter",
+      "shaker",
+      "skipper",
+      "speaker",
+      "sphincter",
+      "sprinter",
+      "squatter",
+      "starter",
+      "super",
+      "supporter",
+      "tanker",
+      "thriller",
+      "toaster",
+      "tuner",
+      "ver",
+      "éther"
+    ],
+    "e": [
+      "ce",
+      "de",
+      "je",
+      "le",
+      "me",
+      "ne",
+      "que",
+      "se",
+      "te"
+    ],
+    "es": [
+      "ces",
+      "des",
+      "es",
+      "les",
+      "mes",
+      "ses",
+      "tes"
+    ]
+  },
+  "nc_exceptions": [
+    "donc",
+    "zinc"
+  ],
+  "ambiguous_protected": {
+    "ananas": {
+      "category": "s",
+      "ipa": [
+        "anana",
+        "ananas"
+      ],
+      "decision": "protect_final"
+    },
+    "anis": {
+      "category": "s",
+      "ipa": [
+        "ani",
+        "anis"
+      ],
+      "decision": "protect_final"
+    },
+    "août": {
+      "category": "t",
+      "ipa": [
+        "u",
+        "ut"
+      ],
+      "decision": "protect_final"
+    },
+    "as": {
+      "category": "s",
+      "ipa": [
+        "a",
+        "as"
+      ],
+      "decision": "protect_final"
+    },
+    "bis": {
+      "category": "s",
+      "ipa": [
+        "bi",
+        "bis"
+      ],
+      "decision": "protect_final"
+    },
+    "boxer": {
+      "category": "er",
+      "ipa": [
+        "bɔkse",
+        "bɔksɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "but": {
+      "category": "t",
+      "ipa": [
+        "by",
+        "byt"
+      ],
+      "decision": "protect_final"
+    },
+    "chat": {
+      "category": "t",
+      "ipa": [
+        "ʃa",
+        "tʃat"
+      ],
+      "decision": "protect_final"
+    },
+    "computer": {
+      "category": "er",
+      "ipa": [
+        "kɔ̃pyte",
+        "kɔ̃pjutœʁ",
+        "kɔ̃pjytœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "corner": {
+      "category": "er",
+      "ipa": [
+        "kɔʁne",
+        "kɔʁnɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "dealer": {
+      "category": "er",
+      "ipa": [
+        "dile",
+        "dilœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "dix": {
+      "category": "x",
+      "ipa": [
+        "dis",
+        "diz",
+        "di"
+      ],
+      "decision": "protect_final"
+    },
+    "driver": {
+      "category": "er",
+      "ipa": [
+        "dʁajve",
+        "dʁajvœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "détritus": {
+      "category": "s",
+      "ipa": [
+        "detʁity",
+        "detʁitys"
+      ],
+      "decision": "protect_final"
+    },
+    "est": {
+      "category": "t",
+      "ipa": [
+        "ɛst",
+        "ɛ"
+      ],
+      "decision": "protect_final"
+    },
+    "exact": {
+      "category": "t",
+      "ipa": [
+        "ɛgzakt",
+        "ɛgza"
+      ],
+      "decision": "protect_final"
+    },
+    "fat": {
+      "category": "t",
+      "ipa": [
+        "fa",
+        "fat"
+      ],
+      "decision": "protect_final"
+    },
+    "flipper": {
+      "category": "er",
+      "ipa": [
+        "flipe",
+        "flipœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "fret": {
+      "category": "t",
+      "ipa": [
+        "fʁɛ",
+        "fʁɛt"
+      ],
+      "decision": "protect_final"
+    },
+    "huit": {
+      "category": "t",
+      "ipa": [
+        "ʼɥit",
+        "ʼɥi"
+      ],
+      "decision": "protect_final"
+    },
+    "inexact": {
+      "category": "t",
+      "ipa": [
+        "inɛgza",
+        "inɛgzakt"
+      ],
+      "decision": "protect_final"
+    },
+    "jet": {
+      "category": "t",
+      "ipa": [
+        "ʒɛ",
+        "dʒɛt"
+      ],
+      "decision": "protect_final"
+    },
+    "land": {
+      "category": "d",
+      "ipa": [
+        "lɑ̃",
+        "lɑ̃d"
+      ],
+      "decision": "protect_final"
+    },
+    "las": {
+      "category": "s",
+      "ipa": [
+        "la",
+        "las"
+      ],
+      "decision": "protect_final"
+    },
+    "lis": {
+      "category": "s",
+      "ipa": [
+        "lis",
+        "li"
+      ],
+      "decision": "protect_final"
+    },
+    "lord": {
+      "category": "d",
+      "ipa": [
+        "lɔʁ",
+        "lɔʁd"
+      ],
+      "decision": "protect_final"
+    },
+    "manager": {
+      "category": "er",
+      "ipa": [
+        "manadʒe",
+        "manaʒe",
+        "manadʒœʁ",
+        "manadʒɛʁ",
+        "manaʒœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "mat": {
+      "category": "t",
+      "ipa": [
+        "mat",
+        "ma"
+      ],
+      "decision": "protect_final"
+    },
+    "mixer": {
+      "category": "er",
+      "ipa": [
+        "mikse",
+        "miksɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "mœurs": {
+      "category": "s",
+      "ipa": [
+        "mœʁ",
+        "mœʁs"
+      ],
+      "decision": "protect_final"
+    },
+    "os": {
+      "category": "s",
+      "ipa": [
+        "ɔs",
+        "o"
+      ],
+      "decision": "protect_final"
+    },
+    "pet": {
+      "category": "t",
+      "ipa": [
+        "pɛ",
+        "pɛt"
+      ],
+      "decision": "protect_final"
+    },
+    "plus": {
+      "category": "s",
+      "ipa": [
+        "ply",
+        "plys"
+      ],
+      "decision": "protect_final"
+    },
+    "pointer": {
+      "category": "er",
+      "ipa": [
+        "pwɛ̃te",
+        "pwɛ̃tœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "porter": {
+      "category": "er",
+      "ipa": [
+        "pɔʁte",
+        "pɔʁtɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "poster": {
+      "category": "er",
+      "ipa": [
+        "pɔste",
+        "pɔstɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "prospect": {
+      "category": "t",
+      "ipa": [
+        "pʁɔspɛ",
+        "pʁɔspɛkt"
+      ],
+      "decision": "protect_final"
+    },
+    "reporter": {
+      "category": "er",
+      "ipa": [
+        "ʁəpɔʁte",
+        "ʁəpɔʁtɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "rot": {
+      "category": "t",
+      "ipa": [
+        "ʁo",
+        "ʁɔt"
+      ],
+      "decision": "protect_final"
+    },
+    "scanner": {
+      "category": "er",
+      "ipa": [
+        "skane",
+        "skanɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "sens": {
+      "category": "s",
+      "ipa": [
+        "sɑ̃s",
+        "sɑ̃"
+      ],
+      "decision": "protect_final"
+    },
+    "six": {
+      "category": "x",
+      "ipa": [
+        "sis",
+        "siz",
+        "si"
+      ],
+      "decision": "protect_final"
+    },
+    "sprinter": {
+      "category": "er",
+      "ipa": [
+        "spʁinte",
+        "spʁintœʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "squatter": {
+      "category": "er",
+      "ipa": [
+        "skwatœʁ",
+        "skwate"
+      ],
+      "decision": "protect_final"
+    },
+    "suez": {
+      "category": "z",
+      "ipa": [
+        "sɥe",
+        "sɥɛz"
+      ],
+      "decision": "protect_final"
+    },
+    "supporter": {
+      "category": "er",
+      "ipa": [
+        "sypɔʁte",
+        "sypɔʁtɛʁ"
+      ],
+      "decision": "protect_final"
+    },
+    "sus": {
+      "category": "s",
+      "ipa": [
+        "sy",
+        "sys"
+      ],
+      "decision": "protect_final"
+    },
+    "toaster": {
+      "category": "er",
+      "ipa": [
+        "tɔstɛʁ",
+        "toste"
+      ],
+      "decision": "protect_final"
+    },
+    "tous": {
+      "category": "s",
+      "ipa": [
+        "tu",
+        "tus"
+      ],
+      "decision": "protect_final"
+    },
+    "tout": {
+      "category": "t",
+      "ipa": [
+        "tu",
+        "tut"
+      ],
+      "decision": "protect_final"
+    },
+    "transit": {
+      "category": "t",
+      "ipa": [
+        "tʁɑ̃zit",
+        "tʁɑ̃zi"
+      ],
+      "decision": "protect_final"
+    },
+    "vis": {
+      "category": "s",
+      "ipa": [
+        "vis",
+        "vi"
+      ],
+      "decision": "protect_final"
+    }
+  },
+  "analysis": {
+    "ct_not_safe_suffix": {
+      "overlap_pronounced": 19,
+      "overlap_silent": 8,
+      "overlap_ambiguous": 4,
+      "silent_examples": [
+        "aspect",
+        "circonspect",
+        "distinct",
+        "instinct",
+        "irrespect",
+        "respect",
+        "succinct",
+        "suspect"
+      ],
+      "note": "'-ct' is NOT a safe suffix because respect/aspect/instinct/distinct/succinct/suspect/circonspect have silent ct; pronounced -ct words are listed explicitly under 't'."
+    },
+    "nc_exceptions_verified": [
+      {
+        "word": "donc",
+        "ipa": [
+          "dɔ̃k"
+        ]
+      },
+      {
+        "word": "zinc",
+        "ipa": [
+          "zɛ̃g"
+        ]
+      },
+      {
+        "word": "avec",
+        "ipa": [
+          "avɛk"
+        ]
+      }
+    ]
+  },
+  "stats": {
+    "total_words": 371,
+    "per_category": {
+      "s": 100,
+      "t": 92,
+      "d": 15,
+      "x": 5,
+      "z": 13,
+      "p": 43,
+      "g": 17,
+      "er": 70,
+      "e": 9,
+      "es": 7
+    },
+    "safe_suffix_count": 6,
+    "ambiguous_count": 52,
+    "curated_rejected_as_silent": 136
+  }
+}
