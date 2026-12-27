@@ -1,25 +1,26 @@
 (function () {
   "use strict";
 
-  var DEMO_DURATION = 15.5;
+  var DEMO_DURATION = 16.0;
   var PALETTE_STEPS = 12;
 
   var DEMO_BEATS = [
-    { id: "act1-solid",     time: 0.35,  label: "Act 1 — Opening solid ink" },
-    { id: "act1-faded",     time: 2.10,  label: "Act 1 — Exhale faded (petits liaison solid)" },
-    { id: "mut1-before",    time: 3.25,  label: "Act 2.1 — Les hommes (liaison s solid)" },
-    { id: "mut1-after",     time: 4.95,  label: "Act 2.1 — Les héros (liaison s faded)" },
-    { id: "mut2-before",    time: 5.85,  label: "Act 2.2 — Le président (noun -en solid)" },
-    { id: "mut2-after",     time: 7.20,  label: "Act 2.2 — Ils président (3pl -ent faded)" },
-    { id: "mut3-before",    time: 8.20,  label: "Act 2.3 — Six chats (x faded)" },
-    { id: "mut3-after",     time: 9.60,  label: "Act 2.3 — Six amis (x restored)" },
-    { id: "act3-selection", time: 11.30, label: "Act 3 — Plain text selection sweep" },
-    { id: "act3-dark",      time: 12.25, label: "Act 3 — Native dark CPAL palette" },
-    { id: "act4-colophon",  time: 14.80, label: "Act 4 — Muet Sans colophon" }
+    { id: "act1-solid",       time: 0.45,  label: "Act 1 — Opening solid ink (Boulangerie)" },
+    { id: "act1-boulangerie", time: 2.25,  label: "Act 1 — 8 silent letters + OH LÀ LÀ stamp" },
+    { id: "mut1-before",      time: 3.45,  label: "Act 2.1 — Un œuf (f solid)" },
+    { id: "mut1-after",       time: 5.10,  label: "Act 2.1 — Des œufs (f & s vanished)" },
+    { id: "mut2-before",      time: 6.10,  label: "Act 2.2 — Six croissants (x silent)" },
+    { id: "mut2-after",       time: 7.80,  label: "Act 2.2 — Six escargots (x solid liaison)" },
+    { id: "mut3-before",      time: 8.85,  label: "Act 2.3 — Le président (noun -en solid)" },
+    { id: "mut3-after",       time: 10.40, label: "Act 2.3 — Ils président (3pl -ent faded)" },
+    { id: "act3-selection",   time: 12.15, label: "Act 3 — Plain text selection sweep" },
+    { id: "act3-ardoise",     time: 13.05, label: "Act 3 — L\u2019Ardoise native dark CPAL palette" },
+    { id: "act4-exhale",      time: 14.55, label: "Act 4 — Muet Sans exhale + VOILÀ pop-in" },
+    { id: "act4-colophon",    time: 15.50, label: "Act 4 — Parisian bistro colophon" }
   ];
 
-  var ACT1_TEXT = "Les petits enfants dorment déjà.";
-  var ACT3_TEXT = "En automne, sept sculpteurs comptent vingt doigts d\u2019or.";
+  var ACT1_TEXT = "Les croissants chauds sont pr\u00eats !";
+  var ACT3_TEXT = "Sept croissants, vingt escargots, deux caf\u00e9s.";
   var ACT4_WORDMARK = "Muet Sans";
 
   // Query parameters (?record=1, ?aspect=16x9|9x16, optional preview ?t=)
@@ -33,8 +34,7 @@
 
   // DOM references
   var stageEl = document.getElementById("stage");
-  var phaseIndexEl = document.getElementById("phase-index");
-  var phaseLabelEl = document.getElementById("phase-label");
+  var actPillEl = document.getElementById("act-pill");
   var folioTagEl = document.getElementById("folio-tag");
   var timelineFillEl = document.getElementById("timeline-fill");
 
@@ -45,16 +45,19 @@
   var caretEl = document.getElementById("caret");
 
   var act1El = document.getElementById("act-1");
+  var act1StampEl = document.getElementById("act1-stamp");
   var act1TextEl = document.getElementById("act1-text");
+  var act1MarginaliaEl = document.getElementById("act1-marginalia");
 
   var act2El = document.getElementById("act-2");
   var act2AnchorEl = document.getElementById("act2-anchor");
   var act2TextEl = document.getElementById("act2-text");
-  var act2CaptionEl = document.getElementById("act2-caption");
-  var mutPipEls = [
-    document.getElementById("mut-pip-0"),
-    document.getElementById("mut-pip-1"),
-    document.getElementById("mut-pip-2")
+  var act2CaptionMainEl = document.getElementById("act2-caption-main");
+  var act2CaptionPillEl = document.getElementById("act2-caption-pill");
+  var mutDotEls = [
+    document.getElementById("mut-dot-0"),
+    document.getElementById("mut-dot-1"),
+    document.getElementById("mut-dot-2")
   ];
 
   var act3El = document.getElementById("act-3");
@@ -63,6 +66,7 @@
   var act3CaptionEl = document.getElementById("act3-caption");
 
   var act4El = document.getElementById("act-4");
+  var act4StampEl = document.getElementById("act4-stamp");
   var act4WordmarkEl = document.getElementById("act4-wordmark");
   var act4MetaEl = document.getElementById("act4-meta");
 
@@ -73,7 +77,7 @@
   var hudAspectEl = document.getElementById("hud-aspect");
 
   // --------------------------------------------------------------------------
-  // Pure math & easing helpers
+  // Pure math & deterministic easing helpers
   // --------------------------------------------------------------------------
   function clamp(value, min, max) {
     return value < min ? min : value > max ? max : value;
@@ -101,6 +105,13 @@
     return x * x * x;
   }
 
+  function easeOutBack(p) {
+    var x = clamp(p, 0, 1);
+    var c1 = 1.70158;
+    var c3 = c1 + 1;
+    return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2);
+  }
+
   function paletteName(theme, easedProgress) {
     var step = Math.round(clamp(easedProgress, 0, 1) * PALETTE_STEPS);
     if (theme === "dark") {
@@ -109,17 +120,33 @@
     return "--ink-" + step;
   }
 
-  // Deterministic caret opacity: solid while actively typing/moving, gentle
-  // editorial blink during static holds.
+  function applyStampPop(el, rawProgress, restAngleDeg) {
+    var p = clamp(rawProgress, 0, 1);
+    if (p <= 0.001) {
+      el.style.opacity = "0";
+      el.style.transform =
+        "rotate(" + (restAngleDeg - 7).toFixed(2) + "deg) scale(0.45)";
+      return;
+    }
+    var spring = easeOutBack(p);
+    var fade = easeOutCubic(clamp(p * 2.2, 0, 1));
+    var scale = 0.45 + 0.55 * spring;
+    var angle = restAngleDeg - 7 * (1 - easeOutCubic(p));
+    el.style.opacity = fade.toFixed(4);
+    el.style.transform =
+      "rotate(" + angle.toFixed(2) + "deg) scale(" + scale.toFixed(4) + ")";
+  }
+
+  // Deterministic caret opacity: solid while typing/moving, rhythmic blink on holds
   function caretOpacity(t, isActiveTyping, holdStart) {
     if (isActiveTyping) {
       return 1;
     }
     var elapsed = Math.max(0, t - holdStart);
-    if (elapsed < 0.35) {
+    if (elapsed < 0.34) {
       return 1;
     }
-    var cycle = ((elapsed - 0.35) % 0.9) / 0.9;
+    var cycle = ((elapsed - 0.34) % 0.88) / 0.88;
     return cycle < 0.52 ? 1 : 0.14;
   }
 
@@ -274,7 +301,7 @@
       var rectEl = selectionRectEls[k];
       if (k < merged.length) {
         var b = merged[k];
-        var padX = 4;
+        var padX = 5;
         var padY = 2;
         rectEl.style.display = "block";
         rectEl.style.left = (b.x - padX).toFixed(2) + "px";
@@ -360,102 +387,121 @@
   }
 
   // --------------------------------------------------------------------------
-  // Act 2 State Evaluator (2.80s – 10.20s)
+  // Act 2 State Evaluator (3.00s – 11.10s)
   // --------------------------------------------------------------------------
   function computeAct2State(t) {
-    // Mutation 1 (2.80s – 5.40s): Les hommes -> Les héros (Liaison -> h aspiré)
-    if (t < 5.4) {
-      var enter1 = easeOutCubic(norm(t, 2.80, 3.00));
-      var exit1 = easeInCubic(norm(t, 5.20, 5.40));
+    // Mutation 1 (3.00s – 5.70s): Un œuf -> Des œufs
+    if (t < 5.70) {
+      var enter1 = easeOutCubic(norm(t, 3.00, 3.20));
+      var exit1 = easeInCubic(norm(t, 5.48, 5.70));
       var alpha1 = enter1 * (1 - exit1);
-      var y1 = (1 - enter1) * 12 - exit1 * 10;
+      var y1 = (1 - enter1) * 14 - exit1 * 10;
 
-      var text1 = "Les hommes";
-      var caretPos1 = 10;
+      var text1 = "Un \u0153uf";
+      var selStart1 = 0;
+      var selEnd1 = 0;
+      var selAlpha1 = 0;
+      var caretPos1 = 6;
+      var showCaret1 = true;
       var typing1 = false;
-      var holdStart1 = 2.80;
+      var holdStart1 = 3.00;
+      var pillText1 = "";
+      var pillAlpha1 = 0;
 
-      if (t >= 3.55 && t < 3.63) {
-        text1 = "Les homme"; caretPos1 = 9; typing1 = true;
-      } else if (t >= 3.63 && t < 3.71) {
-        text1 = "Les homm"; caretPos1 = 8; typing1 = true;
-      } else if (t >= 3.71 && t < 3.79) {
-        text1 = "Les hom"; caretPos1 = 7; typing1 = true;
-      } else if (t >= 3.79 && t < 3.87) {
-        text1 = "Les ho"; caretPos1 = 6; typing1 = true;
-      } else if (t >= 3.87 && t < 3.95) {
-        text1 = "Les h"; caretPos1 = 5; typing1 = true;
-      } else if (t >= 3.95 && t < 4.13) {
-        text1 = "Les "; caretPos1 = 4; typing1 = true;
-      } else if (t >= 4.13 && t < 4.23) {
-        text1 = "Les h"; caretPos1 = 5; typing1 = true;
-      } else if (t >= 4.23 && t < 4.33) {
-        text1 = "Les h\u00e9"; caretPos1 = 6; typing1 = true;
-      } else if (t >= 4.33 && t < 4.43) {
-        text1 = "Les h\u00e9r"; caretPos1 = 7; typing1 = true;
-      } else if (t >= 4.43 && t < 4.67) {
-        // Intentional 0.24s pause right before final 's' so viewer tracks 'Les'
-        text1 = "Les h\u00e9ro"; caretPos1 = 8; typing1 = true;
-      } else if (t >= 4.67) {
-        text1 = "Les h\u00e9ros"; caretPos1 = 9; typing1 = false; holdStart1 = 4.67;
+      if (t >= 3.62 && t < 3.92) {
+        // Sweep cobalt selection across "Un" [0, 2]
+        var sweep1 = easeOutCubic(norm(t, 3.62, 3.78));
+        selStart1 = 0;
+        selEnd1 = 2 * sweep1;
+        selAlpha1 = alpha1;
+        showCaret1 = false;
+      } else if (t >= 3.92 && t < 4.02) {
+        text1 = "D \u0153uf";
+        caretPos1 = 1;
+        typing1 = true;
+      } else if (t >= 4.02 && t < 4.12) {
+        text1 = "De \u0153uf";
+        caretPos1 = 2;
+        typing1 = true;
+      } else if (t >= 4.12 && t < 4.30) {
+        text1 = "Des \u0153uf";
+        caretPos1 = 3;
+        typing1 = true;
+      } else if (t >= 4.30 && t < 4.56) {
+        // Caret hops cleanly to end (pos 7) for a brief 0.26s anticipation pause
+        text1 = "Des \u0153uf";
+        caretPos1 = 7;
+        typing1 = true;
+      } else if (t >= 4.56) {
+        // Final 's' lands: BOTH 'f' and 's' vanish, while 's' in 'Des' stays solid!
+        text1 = "Des \u0153ufs";
+        caretPos1 = 8;
+        typing1 = false;
+        holdStart1 = 4.56;
+        pillText1 = "\u2192  2+ eggs: drop \u201cf\u201d & \u201cs\u201d";
+        pillAlpha1 = easeOutCubic(norm(t, 4.56, 4.78));
       }
 
       return {
         mutIndex: 0,
-        caption: "Liaison \u2192 h aspir\u00e9",
+        captionMain: "1 egg: say the \u201cf\u201d",
+        captionPill: pillText1,
+        captionPillAlpha: pillAlpha1,
         text: text1,
         opacity: alpha1,
         offsetY: y1,
-        selStart: 0,
-        selEnd: 0,
-        selOpacity: 0,
+        selStart: selStart1,
+        selEnd: selEnd1,
+        selOpacity: selAlpha1,
         caretPos: caretPos1,
-        caretAlpha: alpha1 * caretOpacity(t, typing1, holdStart1)
+        caretAlpha: showCaret1 ? alpha1 * caretOpacity(t, typing1, holdStart1) : 0
       };
     }
 
-    // Mutation 2 (5.40s – 7.80s): Le président -> Ils président (Noun -> 3pl verb)
-    if (t < 7.8) {
-      var enter2 = easeOutCubic(norm(t, 5.40, 5.58));
-      var exit2 = easeInCubic(norm(t, 7.60, 7.80));
+    // Mutation 2 (5.70s – 8.40s): Six croissants -> Six escargots
+    if (t < 8.40) {
+      var enter2 = easeOutCubic(norm(t, 5.70, 5.90));
+      var exit2 = easeInCubic(norm(t, 8.18, 8.40));
       var alpha2 = enter2 * (1 - exit2);
-      var y2 = (1 - enter2) * 12 - exit2 * 10;
+      var y2 = (1 - enter2) * 14 - exit2 * 10;
 
-      var text2 = "Le pr\u00e9sident";
+      var text2 = "Six croissants";
       var selStart2 = 0;
       var selEnd2 = 0;
       var selAlpha2 = 0;
-      var caretPos2 = 2;
+      var caretPos2 = 14;
       var showCaret2 = true;
       var typing2 = false;
-      var holdStart2 = 5.40;
+      var holdStart2 = 5.70;
 
-      if (t >= 6.08 && t < 6.42) {
-        // Sweep selection wash across "Le" [0, 2]
-        var sweep2 = easeOutCubic(norm(t, 6.08, 6.24));
-        selStart2 = 0;
-        selEnd2 = 2 * sweep2;
+      var targetWord = "escargots";
+      var typeStart2 = 6.70;
+      var charStep2 = 0.08;
+
+      if (t >= 6.32 && t < typeStart2) {
+        // Sweep cobalt selection across "croissants" [4, 14]
+        var sweep2 = easeOutCubic(norm(t, 6.32, 6.54));
+        selStart2 = 4;
+        selEnd2 = 4 + 10 * sweep2;
         selAlpha2 = alpha2;
         showCaret2 = false;
-      } else if (t >= 6.42 && t < 6.55) {
-        text2 = "I pr\u00e9sident";
-        caretPos2 = 1;
-        typing2 = true;
-      } else if (t >= 6.55 && t < 6.79) {
-        // Intentional 0.24s pause on "Il président" right before final 's'
-        text2 = "Il pr\u00e9sident";
-        caretPos2 = 2;
-        typing2 = true;
-      } else if (t >= 6.79) {
-        text2 = "Ils pr\u00e9sident";
-        caretPos2 = 3;
-        typing2 = false;
-        holdStart2 = 6.79;
+      } else if (t >= typeStart2) {
+        var typedCount = Math.min(
+          targetWord.length,
+          Math.floor((t - typeStart2) / charStep2) + 1
+        );
+        text2 = "Six " + targetWord.slice(0, typedCount);
+        caretPos2 = 4 + typedCount;
+        var finishTime2 = typeStart2 + (targetWord.length - 1) * charStep2;
+        typing2 = t < finishTime2 + 0.06;
+        holdStart2 = finishTime2;
       }
 
       return {
         mutIndex: 1,
-        caption: "Noun \u2192 3pl verb",
+        captionMain: "Consonant \u2192 vowel liaison wakes up the \u201cx\u201d",
+        captionPill: "",
+        captionPillAlpha: 0,
         text: text2,
         opacity: alpha2,
         offsetY: y2,
@@ -467,51 +513,49 @@
       };
     }
 
-    // Mutation 3 (7.80s – 10.20s): Six chats -> Six amis (Consonant -> vowel liaison)
-    var enter3 = easeOutCubic(norm(t, 7.80, 7.98));
-    var exit3 = easeInCubic(norm(t, 9.98, 10.20));
+    // Mutation 3 (8.40s – 11.10s): Le président -> Ils président
+    var enter3 = easeOutCubic(norm(t, 8.40, 8.60));
+    var exit3 = easeInCubic(norm(t, 10.86, 11.10));
     var alpha3 = enter3 * (1 - exit3);
-    var y3 = (1 - enter3) * 12 - exit3 * 10;
+    var y3 = (1 - enter3) * 14 - exit3 * 10;
 
-    var text3 = "Six chats";
+    var text3 = "Le pr\u00e9sident";
     var selStart3 = 0;
     var selEnd3 = 0;
     var selAlpha3 = 0;
-    var caretPos3 = 9;
+    var caretPos3 = 2;
     var showCaret3 = true;
     var typing3 = false;
-    var holdStart3 = 7.80;
+    var holdStart3 = 8.40;
 
-    if (t >= 8.48 && t < 8.84) {
-      // Sweep selection wash across "chats" [4, 9]
-      var sweep3 = easeOutCubic(norm(t, 8.48, 8.66));
-      selStart3 = 4;
-      selEnd3 = 4 + 5 * sweep3;
+    if (t >= 9.04 && t < 9.42) {
+      // Sweep cobalt selection across "Le" [0, 2]
+      var sweep3 = easeOutCubic(norm(t, 9.04, 9.22));
+      selStart3 = 0;
+      selEnd3 = 2 * sweep3;
       selAlpha3 = alpha3;
       showCaret3 = false;
-    } else if (t >= 8.84 && t < 8.98) {
-      // Typing 'a' wakes up 'x' in "Six" immediately!
-      text3 = "Six a";
-      caretPos3 = 5;
+    } else if (t >= 9.42 && t < 9.54) {
+      text3 = "I pr\u00e9sident";
+      caretPos3 = 1;
       typing3 = true;
-    } else if (t >= 8.98 && t < 9.10) {
-      text3 = "Six am";
-      caretPos3 = 6;
+    } else if (t >= 9.54 && t < 9.78) {
+      // Deliberate 0.24s suspense pause on "Il président" before 's' triggers -ent fade
+      text3 = "Il pr\u00e9sident";
+      caretPos3 = 2;
       typing3 = true;
-    } else if (t >= 9.10 && t < 9.22) {
-      text3 = "Six ami";
-      caretPos3 = 7;
-      typing3 = true;
-    } else if (t >= 9.22) {
-      text3 = "Six amis";
-      caretPos3 = 8;
+    } else if (t >= 9.78) {
+      text3 = "Ils pr\u00e9sident";
+      caretPos3 = 3;
       typing3 = false;
-      holdStart3 = 9.22;
+      holdStart3 = 9.78;
     }
 
     return {
       mutIndex: 2,
-      caption: "Consonant \u2192 vowel liaison",
+      captionMain: "Singular noun \u2192 3rd-person plural verb",
+      captionPill: "",
+      captionPillAlpha: 0,
       text: text3,
       opacity: alpha3,
       offsetY: y3,
@@ -532,66 +576,89 @@
       ? clamp(rawTime, 0, DEMO_DURATION)
       : 0;
 
-    // 1. Timeline progress hairline
+    // 1. Timeline progress bar
     var progress = DEMO_DURATION > 0 ? t / DEMO_DURATION : 0;
     timelineFillEl.style.transform = "scaleX(" + progress.toFixed(6) + ")";
 
-    // 2. Theme state (Act 3b 11.60s–13.00s uses native dark CPAL palette)
-    var isDark = t >= 11.60 && t < 13.00;
+    // 2. Theme state (Act 3b 12.40s–13.70s flips to Parisian L'Ardoise chalkboard)
+    var isDark = t >= 12.40 && t < 13.70;
     root.dataset.theme = isDark ? "dark" : "light";
 
-    // 3. Determine active act & update top editorial header
+    // 3. Active act & Parisian top editorial header
     var activeAct = 1;
-    if (t < 2.80) {
+    if (t < 3.00) {
       activeAct = 1;
-      phaseIndexEl.textContent = "01 / 04";
-      phaseLabelEl.textContent = "EXHALE";
+      actPillEl.textContent = "ACT I \u00b7 BOULANGERIE";
       folioTagEl.style.opacity = "1";
-    } else if (t < 10.20) {
+    } else if (t < 11.10) {
       activeAct = 2;
-      phaseIndexEl.textContent = "02 / 04";
-      phaseLabelEl.textContent = "CONTEXT";
+      actPillEl.textContent = "ACT II \u00b7 EN DIRECT";
       folioTagEl.style.opacity = "1";
-    } else if (t < 13.00) {
+    } else if (t < 13.70) {
       activeAct = 3;
-      phaseIndexEl.textContent = "03 / 04";
-      phaseLabelEl.textContent = "PLAIN TEXT";
+      actPillEl.textContent = "ACT III \u00b7 L\u2019ARDOISE";
       folioTagEl.style.opacity = "1";
     } else {
       activeAct = 4;
-      phaseIndexEl.textContent = "04 / 04";
-      phaseLabelEl.textContent = "MUET SANS";
-      folioTagEl.style.opacity = (1 - easeOutCubic(norm(t, 13.00, 13.30))).toFixed(3);
+      actPillEl.textContent = "ACT IV \u00b7 VOIL\u00c0 !";
+      folioTagEl.style.opacity = (1 - easeOutCubic(norm(t, 13.70, 14.05))).toFixed(3);
     }
 
     // Reset overlays before rendering active act
     hideSelection();
     hideCaret();
 
-    // --- ACT 1 (0.00s – 2.80s): Exhale ---
+    // --- ACT 1 (0.00s – 3.00s): Boulangerie Exhale ---
     if (activeAct === 1) {
       setSingleText(act1TextEl, ACT1_TEXT);
-      var exhaleP = easeInOutCubic(norm(t, 0.75, 1.65));
-      act1TextEl.style.fontPalette = paletteName("light", exhaleP);
 
-      var exit1 = easeInCubic(norm(t, 2.55, 2.80));
-      setActLayer(act1El, 1 - exit1, -exit1 * 10);
+      // Crisp gentle spring entrance on opening beats, always legible at t = 0
+      var enter1 = easeOutCubic(norm(t, 0.00, 0.42));
+      var exhale1 = easeInOutCubic(norm(t, 0.65, 1.60));
+      var exit1 = easeInCubic(norm(t, 2.72, 3.00));
+
+      act1TextEl.style.fontPalette = paletteName("light", exhale1);
+
+      var stampP1 = norm(t, 1.35, 1.85);
+      applyStampPop(act1StampEl, stampP1, -5);
+
+      var capP1 = easeOutCubic(norm(t, 1.45, 1.90));
+      act1MarginaliaEl.style.opacity = capP1.toFixed(4);
+      act1MarginaliaEl.style.transform =
+        "translate3d(0, " + ((1 - capP1) * 10).toFixed(2) + "px, 0)";
+
+      var layerAlpha1 = (0.92 + 0.08 * enter1) * (1 - exit1);
+      var layerY1 = (1 - enter1) * 10 - exit1 * 12;
+
+      setActLayer(act1El, layerAlpha1, layerY1);
       setActLayer(act2El, 0, 0);
       setActLayer(act3El, 0, 0);
       setActLayer(act4El, 0, 0);
       return;
     }
 
-    // --- ACT 2 (2.80s – 10.20s): Living Context ---
+    // --- ACT 2 (3.00s – 11.10s): En Direct Live Mutations ---
     if (activeAct === 2) {
       var st = computeAct2State(t);
       act2AnchorEl.dataset.mut = String(st.mutIndex);
       setSingleText(act2TextEl, st.text);
       act2TextEl.style.fontPalette = "--ink-12";
-      act2CaptionEl.textContent = st.caption;
+      act2CaptionMainEl.textContent = st.captionMain;
 
-      for (var p = 0; p < mutPipEls.length; p++) {
-        mutPipEls[p].dataset.active = p === st.mutIndex ? "true" : "false";
+      if (st.captionPill && st.captionPillAlpha > 0.001) {
+        act2CaptionPillEl.textContent = st.captionPill;
+        act2CaptionPillEl.style.display = "inline-flex";
+        act2CaptionPillEl.style.opacity = st.captionPillAlpha.toFixed(4);
+        act2CaptionPillEl.style.transform =
+          "translate3d(0, " + ((1 - st.captionPillAlpha) * 6).toFixed(2) + "px, 0)";
+      } else {
+        act2CaptionPillEl.style.display = "none";
+        act2CaptionPillEl.style.opacity = "0";
+        act2CaptionPillEl.style.transform = "translate3d(0, 0, 0)";
+      }
+
+      for (var d = 0; d < mutDotEls.length; d++) {
+        mutDotEls[d].dataset.active = d === st.mutIndex ? "true" : "false";
       }
 
       setActLayer(act1El, 0, 0);
@@ -599,7 +666,7 @@
       setActLayer(act3El, 0, 0);
       setActLayer(act4El, 0, 0);
 
-      // Measure Range after act2El is visible and text/transform are committed
+      // Measure Range strictly after act2El is visible and text/transform are committed
       if (st.selOpacity > 0.001 && st.selEnd > st.selStart) {
         renderSelectionRange(act2TextEl, st.selStart, st.selEnd, st.selOpacity);
       }
@@ -609,23 +676,23 @@
       return;
     }
 
-    // --- ACT 3 (10.20s – 13.00s): Plain Text & Native Dark Palette ---
+    // --- ACT 3 (11.10s – 13.70s): Plain Selectable Text & L'Ardoise ---
     if (activeAct === 3) {
       setSingleText(act3TextEl, ACT3_TEXT);
       act3TextEl.style.fontPalette = isDark ? "--dark-muet" : "--ink-12";
 
-      var enter3 = easeOutCubic(norm(t, 10.20, 10.42));
-      var exit3 = easeInCubic(norm(t, 12.78, 13.00));
+      var enter3 = easeOutCubic(norm(t, 11.10, 11.32));
+      var exit3 = easeInCubic(norm(t, 13.48, 13.70));
       var alpha3 = enter3 * (1 - exit3);
-      var y3 = (1 - enter3) * 10 - exit3 * 8;
+      var y3 = (1 - enter3) * 10 - exit3 * 10;
 
       if (isDark) {
-        act3CaptionEl.textContent = "Native light & dark CPAL palettes";
-        var darkCapIn = easeOutCubic(norm(t, 11.60, 11.78));
+        act3CaptionEl.textContent = "L\u2019Ardoise \u00b7 Native dark CPAL palette";
+        var darkCapIn = easeOutCubic(norm(t, 12.40, 12.60));
         act3MarginaliaEl.style.opacity = darkCapIn.toFixed(3);
       } else {
         act3CaptionEl.textContent = "Plain selectable text \u00b7 Zero JavaScript spans";
-        var lightCapIn = easeOutCubic(norm(t, 10.32, 10.55));
+        var lightCapIn = easeOutCubic(norm(t, 11.20, 11.42));
         act3MarginaliaEl.style.opacity = lightCapIn.toFixed(3);
       }
 
@@ -634,23 +701,26 @@
       setActLayer(act3El, alpha3, y3);
       setActLayer(act4El, 0, 0);
 
-      // 10.55s–11.60s: smooth horizontal text-selection highlight sweep across unbroken text node
-      if (!isDark && t >= 10.55 && t < 11.60) {
-        var sweepP = easeInOutCubic(norm(t, 10.55, 11.28));
-        var releaseFade = 1 - easeInCubic(norm(t, 11.48, 11.60));
+      // 11.40s–12.38s: smooth cobalt selection highlight sweep across full unbroken text node
+      if (!isDark && t >= 11.40 && t < 12.40) {
+        var sweepP = easeInOutCubic(norm(t, 11.40, 12.15));
+        var releaseFade = 1 - easeInCubic(norm(t, 12.26, 12.38));
         var selEnd = sweepP * ACT3_TEXT.length;
         renderSelectionRange(act3TextEl, 0, selEnd, alpha3 * releaseFade);
       }
       return;
     }
 
-    // --- ACT 4 (13.00s – 15.50s): Editorial Colophon ---
+    // --- ACT 4 (13.70s – 16.00s): Voilà! Colophon ---
     setSingleText(act4WordmarkEl, ACT4_WORDMARK);
-    var enter4 = easeOutCubic(norm(t, 13.00, 13.26));
-    var exhale4 = easeInOutCubic(norm(t, 13.45, 14.10));
-    var metaIn4 = easeOutCubic(norm(t, 13.55, 13.98));
+    var enter4 = easeOutCubic(norm(t, 13.70, 13.98));
+    var exhale4 = easeInOutCubic(norm(t, 14.15, 14.80));
+    var stampP4 = norm(t, 14.40, 14.80);
+    var metaIn4 = easeOutCubic(norm(t, 14.20, 14.68));
 
     act4WordmarkEl.style.fontPalette = paletteName("light", exhale4);
+    applyStampPop(act4StampEl, stampP4, -4.5);
+
     act4MetaEl.style.opacity = metaIn4.toFixed(4);
     act4MetaEl.style.transform =
       "translate3d(0, " + ((1 - metaIn4) * 10).toFixed(2) + "px, 0)";
@@ -760,7 +830,7 @@
   });
 
   // --------------------------------------------------------------------------
-  // Expose D2 Capture Contract on window
+  // Expose Capture Contract on window
   // --------------------------------------------------------------------------
   window.__DEMO_DURATION = DEMO_DURATION;
   window.__DEMO_BEATS = DEMO_BEATS;
@@ -775,10 +845,17 @@
     bindPreviewControls();
     recordFrame(isRecordMode ? 0 : previewTime);
 
+    var preloadSample =
+      ACT1_TEXT +
+      "Un \u0153uf Des \u0153ufs Six escargots Ils pr\u00e9sident" +
+      ACT3_TEXT +
+      ACT4_WORDMARK +
+      "OH L\u00c0 L\u00c0 ! VOIL\u00c0 !";
+
     var fontReadyPromise;
     if (document.fonts && typeof document.fonts.load === "function") {
       fontReadyPromise = Promise.all([
-        document.fonts.load('400 72px "Muet Sans"', ACT1_TEXT + ACT3_TEXT + ACT4_WORDMARK),
+        document.fonts.load('400 72px "Muet Sans"', preloadSample),
         document.fonts.ready
       ]).catch(function () {
         return null;
