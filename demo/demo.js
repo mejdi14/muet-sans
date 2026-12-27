@@ -20,7 +20,7 @@
   ];
 
   var ACT1_TEXT = "Les croissants chauds sont pr\u00eats !";
-  var ACT3_TEXT = "Sept croissants, vingt escargots, deux caf\u00e9s.";
+  var ACT3_TEXT = "Sept croissants, vingt\u00a0escargots, deux caf\u00e9s.";
   var ACT4_WORDMARK = "Muet Sans";
 
   // Query parameters (?record=1, ?aspect=16x9|9x16, optional preview ?t=)
