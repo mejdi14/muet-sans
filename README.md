@@ -129,6 +129,37 @@ python3 -m http.server 8000 --directory site
 
 ---
 
+## Demo Video
+
+[`demo/`](demo/) contains a deterministic 15.5-second kinetic typography showcase driven by the compiled `MuetSans-Regular.woff2` font (single unbroken text nodes, zero JS fading spans) and [`scripts/record_demo.py`](scripts/record_demo.py) captures it frame-by-frame on a virtual clock into 60 fps H.264 MP4s.
+
+### Preview in a Browser
+
+Serve the repository root so `demo/index.html` can load `../dist/MuetSans-Regular.woff2`:
+
+```bash
+python3 -m http.server 8000
+# Open http://localhost:8000/demo/index.html (use Space to pause/resume or toggle 16:9 / 9:16)
+```
+
+### Render 60 fps MP4 Deliverables
+
+Requires `ffmpeg` on `PATH` and optional Python dependencies in [`requirements-demo.txt`](requirements-demo.txt):
+
+```bash
+pip install -r requirements-demo.txt
+
+# Fast 15 fps draft + beat contact sheets
+python scripts/record_demo.py --aspect both --draft --contact-sheet
+
+# Final 60 fps 1080p (16:9) and vertical (9:16) MP4 masters + contact sheets
+python scripts/record_demo.py --aspect both --fps 60 --contact-sheet
+```
+
+Rendered videos (`demo/out/muet-sans-demo-1080p.mp4`, `demo/out/muet-sans-demo-vertical.mp4`) and contact sheets (`demo/out/contact-sheet-16x9.png`, `demo/out/contact-sheet-9x16.png`) are written to `demo/out/` (gitignored).
+
+---
+
 ## Project Documentation
 
 - [`docs/RESEARCH.md`](docs/RESEARCH.md) — Prior art, OpenType `COLR`/`CPAL`/`GSUB` analysis, dataset & license audit.

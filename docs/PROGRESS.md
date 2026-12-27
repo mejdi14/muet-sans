@@ -13,3 +13,9 @@
   - **Apple CoreText vs HarfBuzz OT**: **298 / 298 identical (0 diffs)**.
   - **Chromium (`1280×800` & `375×812`)**: 0 console/network errors, verified COLR/CPAL fading in Light & Dark themes, exact `492px × 117px` zero-shift split compare, live keystroke-by-keystroke `<textarea>` reshaping, and 0 px horizontal overflow on mobile.
 - **Phase 10 (Release Prep)**: Completed `README.md`, synced `build_font.py` to `site/fonts/`, added automated CoreText parity test, and verified all unit tests pass.
+
+## 2026-12-27 — 60 fps Video Demo Pipeline & Renders (`demo-video`)
+
+- **D1 (`demo-stage`, `c1805d1`)**: Built the deterministic 15.5s kinetic typography stage (`demo/index.html`, `demo/demo.css`, `demo/demo.js`) showcasing 4 acts (Exhale, Living Context mutations, Plain Text selection + native dark CPAL palette, Editorial Colophon) on single unbroken text nodes driven purely by `MuetSans-Regular.woff2`.
+- **D2 (`demo-recorder`, `fdce4df`)**: Built `scripts/record_demo.py` and `requirements-demo.txt` to serve the repo over ephemeral localhost HTTP, step `window.__recordFrame(t)` deterministically in headless Chromium, encode 60 fps H.264 `yuv420p` (`bt709`) MP4s via `ffmpeg`, and emit labeled 11-beat contact sheets.
+- **D3 (`demo-video`)**: Merged `demo-stage` and `demo-recorder`, added `demo/out/` to `.gitignore`, inspected draft contact sheets, refined colophon subtitle wrapping (`text-wrap: balance`) and metadata/caption legibility in `demo/demo.css`, rendered and `ffprobe`-verified both 60 fps masters (`muet-sans-demo-1080p.mp4` 1920×1080 518.5 KB, `muet-sans-demo-vertical.mp4` 1080×1920 469.2 KB, 931 frames @ 60 fps, 15.52s) and contact sheets, and updated `README.md` and `docs/`.
